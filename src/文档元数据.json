@@ -28,51 +28,25 @@
   "read/css/CSS 技术揭秘与实战通关/blur模糊滤镜使用技巧及搭配contrast元素边缘处理": {
     "title": "blur模糊滤镜使用技巧及搭配contrast元素边缘处理",
     "description": "介绍 CSS blur 模糊滤镜的毛玻璃、彩色阴影、3D 视差、主题色提取等应用技巧，以及 blur 与 contrast 滤镜融合的燃熔效果。",
-    "tags": [
-      "css",
-      "filter",
-      "blur",
-      "contrast",
-      "backdrop-filter",
-      "fusion"
-    ],
+    "tags": ["css", "filter", "blur", "contrast", "backdrop-filter", "fusion"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/css 阴影": {
     "title": "CSS 阴影",
     "description": "系统讲解 CSS 阴影基础语法、单侧阴影、立体阴影、浮雕阴影等实用技巧，涵盖 box-shadow、text-shadow 与 filter:drop-shadow 的对比分析。",
-    "tags": [
-      "css",
-      "box-shadow",
-      "text-shadow",
-      "drop-shadow",
-      "shadow"
-    ],
+    "tags": ["css", "box-shadow", "text-shadow", "drop-shadow", "shadow"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/filter的三种滤镜模式": {
     "title": "filter在CSS中的三种滤镜模式及其特殊性介绍",
     "description": "介绍 CSS filter 的三种使用方式（filter、backdrop-filter、SVG 滤镜），对比作用对象差异，深入分析 Backdrop Root 导致 3D 失效与 fixed 定位失效的原理。",
-    "tags": [
-      "css",
-      "filter",
-      "backdrop-filter",
-      "svg",
-      "backdrop-root"
-    ],
+    "tags": ["css", "filter", "backdrop-filter", "svg", "backdrop-root"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/shadow的高级技巧": {
     "title": "shadow的高级技巧",
     "description": "讲解 box-shadow 复制自身图形、绘制曲线、遮罩模拟、氖灯效果、hover 过渡动画等高级技巧，并对比阴影动画中重绘与重排的性能差异。",
-    "tags": [
-      "css",
-      "box-shadow",
-      "shadow",
-      "animation",
-      "performance",
-      "neon"
-    ],
+    "tags": ["css", "box-shadow", "shadow", "animation", "performance", "neon"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/mask实现高阶动画效果": {
@@ -91,86 +65,43 @@
   "read/css/CSS 技术揭秘与实战通关/巧用遮罩解决各类视觉难题": {
     "title": "mask：巧用遮罩解决各类视觉难题",
     "description": "系统讲解 CSS mask 属性在裁剪、内切圆、渐变显隐、融合效果、内容切换等场景中的应用，并介绍 mask-composite 的叠加技巧。",
-    "tags": [
-      "css",
-      "mask",
-      "mask-composite",
-      "clip",
-      "gradient"
-    ],
+    "tags": ["css", "mask", "mask-composite", "clip", "gradient"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/clip-path实现形态及区域变化等高级动画效果": {
     "title": "clip-path：实现形态及区域变化等高级动画效果",
     "description": "讲解 clip-path 形变动画、图形变换动画、边框动画的实现方法，分析顶点数不一致导致的逐帧动画问题及解决方案。",
-    "tags": [
-      "css",
-      "clip-path",
-      "animation",
-      "polygon",
-      "inset",
-      "shape"
-    ],
+    "tags": ["css", "clip-path", "animation", "polygon", "inset", "shape"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/clip-path实现不规则图形及溢出场景": {
     "title": "clip-path 实现不规则图形及溢出场景",
     "description": "介绍 clip-path 基本用法，通过 polygon 实现不规则图形裁剪，并利用 drop-shadow 解决裁剪后边框缺失的问题。",
-    "tags": [
-      "css",
-      "clip-path",
-      "polygon",
-      "drop-shadow",
-      "border"
-    ],
+    "tags": ["css", "clip-path", "polygon", "drop-shadow", "border"],
     "authors": []
   },
   "read/css/CSS 技术揭秘与实战通关/filter中比阴影更强大的drop-shadow阴影技巧": {
     "title": "filter中比阴影更强大的drop-shadow阴影技巧",
     "description": "对比 drop-shadow 与 box-shadow 在作用范围、语法层面的差异，展示 drop-shadow 在非矩形边框、多重阴影、不规则形状等场景中的优势。",
-    "tags": [
-      "css",
-      "filter",
-      "drop-shadow",
-      "box-shadow",
-      "shadow"
-    ],
+    "tags": ["css", "filter", "drop-shadow", "box-shadow", "shadow"],
     "authors": []
   },
   "read/javascript/ES6标准入门/数组的扩展": {
     "title": "ES6 数组扩展：扩展运算符与实例方法",
     "description": "梳理 ES6 数组扩展的核心特性：扩展运算符、Array.from、Array.of、copyWithin、find/findIndex、fill、entries/keys/values、includes 等方法的语法与使用场景。",
-    "tags": [
-      "es6",
-      "javascript",
-      "array",
-      "spread",
-      "array-from"
-    ],
+    "tags": ["es6", "javascript", "array", "spread", "array-from"],
     "authors": []
   },
   "read/javascript/ES6标准入门/对象的扩展": {
     "title": "ES6 对象扩展：简洁表示法、遍历与 Object 新增方法",
     "description": "梳理 ES6 对象扩展的核心特性：属性简洁表示法、属性名表达式、方法 name 属性、Object.is、Object.assign 的语法与使用场景。",
-    "tags": [
-      "es6",
-      "javascript",
-      "object",
-      "object-assign",
-      "object-is"
-    ],
+    "tags": ["es6", "javascript", "object", "object-assign", "object-is"],
     "authors": []
   },
   "read/javascript/ES6标准入门/数值的扩展": {
     "title": "ES6 数值表示法、Math 扩展与指数运算符",
     "description": "梳理 ES6 数值扩展的核心特性：二进制与八进制表示法、Number 新增方法、Math 对象扩展、指数运算符、Integer 数据类型。",
-    "tags": [
-      "es6",
-      "javascript",
-      "number",
-      "math",
-      "integer"
-    ],
+    "tags": ["es6", "javascript", "number", "math", "integer"],
     "authors": []
   },
   "read/javascript/ES6标准入门/函数的扩展": {
@@ -188,264 +119,133 @@
   "read/javascript/ES6标准入门/正则的扩展": {
     "title": "ES6 正则的构造函数、修饰符与新增属性",
     "description": "梳理 ES6 正则扩展的核心特性：RegExp 构造函数、u/y/s 修饰符、sticky/flags 属性、后行断言等。",
-    "tags": [
-      "es6",
-      "javascript",
-      "regexp",
-      "unicode",
-      "dotall"
-    ],
+    "tags": ["es6", "javascript", "regexp", "unicode", "dotall"],
     "authors": []
   },
   "read/javascript/ES6标准入门/字符串的扩展": {
     "title": "ES6 字符串的扩展方法与模板字符串",
     "description": "梳理 ES6 字符串扩展的核心特性：Unicode 表示法、codePointAt、遍历器接口、includes/startsWith/endsWith、repeat、padStart/padEnd、模板字符串等。",
-    "tags": [
-      "es6",
-      "javascript",
-      "string",
-      "unicode",
-      "template-literal"
-    ],
+    "tags": ["es6", "javascript", "string", "unicode", "template-literal"],
     "authors": []
   },
   "read/javascript/ES6标准入门/读懂ECMAScript规格": {
     "title": "读懂ECMAScript规格",
     "description": "通过相等运算符、数组空位、数组 map 方法的规格解读，展示如何阅读 ECMAScript 语言规范。",
-    "tags": [
-      "ecmascript",
-      "javascript",
-      "specification",
-      "array",
-      "map"
-    ],
+    "tags": ["ecmascript", "javascript", "specification", "array", "map"],
     "authors": []
   },
   "read/javascript/ES6标准入门/变量的解构赋值": {
     "title": "变量的解构赋值及其常见用途",
     "description": "梳理 ES6 解构赋值的核心特性：数组解构、对象解构、字符串解构、数值和布尔值解构、函数参数解构、圆括号问题及常见用途。",
-    "tags": [
-      "es6",
-      "javascript",
-      "destructuring",
-      "array",
-      "object"
-    ],
+    "tags": ["es6", "javascript", "destructuring", "array", "object"],
     "authors": []
   },
   "read/javascript/ES6标准入门/ArrayBuffer": {
     "title": "ArrayBuffer",
     "description": "梳理 JavaScript 二进制数组的核心概念：ArrayBuffer 对象、TypedArray 视图、DataView 视图的用法与区别。",
-    "tags": [
-      "javascript",
-      "arraybuffer",
-      "typedarray",
-      "dataview",
-      "binary"
-    ],
+    "tags": ["javascript", "arraybuffer", "typedarray", "dataview", "binary"],
     "authors": []
   },
   "read/javascript/ES6标准入门/编程风格": {
     "title": "编程风格",
     "description": "整理 ES6 推荐的编程风格指南，涵盖块级作用域、字符串、解构赋值、对象、数组、函数、Map、Class、Module 等模块的最佳实践。",
-    "tags": [
-      "es6",
-      "javascript",
-      "style-guide",
-      "best-practices"
-    ],
+    "tags": ["es6", "javascript", "style-guide", "best-practices"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Module的语法": {
     "title": "Module的语法",
     "description": "梳理 ES6 Module 的核心语法：export/import 命令、严格模式、模块整体加载、export default、export 与 import 的复合写法。",
-    "tags": [
-      "es6",
-      "javascript",
-      "module",
-      "export",
-      "import"
-    ],
+    "tags": ["es6", "javascript", "module", "export", "import"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Module的加载实现": {
     "title": "Module的加载实现",
     "description": "梳理 ES6 模块在浏览器和 Node.js 中的加载实现：浏览器异步加载、ES6 与 CommonJS 差异、循环加载的处理机制。",
-    "tags": [
-      "es6",
-      "javascript",
-      "module",
-      "commonjs",
-      "node"
-    ],
+    "tags": ["es6", "javascript", "module", "commonjs", "node"],
     "authors": []
   },
   "read/javascript/ES6标准入门/修饰器": {
     "title": "修饰器",
     "description": "梳理 ES6 修饰器的核心用法：类的修饰、方法的修饰、core-decorators.js 第三方模块的常用修饰器。",
-    "tags": [
-      "es6",
-      "javascript",
-      "decorator",
-      "class",
-      "core-decorators"
-    ],
+    "tags": ["es6", "javascript", "decorator", "class", "core-decorators"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Class的基本语法": {
     "title": "Class的基本语法",
     "description": "梳理 ES6 Class 的核心语法：简介、constructor 方法、类的实例对象、Class 表达式、不存在变量提升、私有方法与私有属性、this 指向、静态方法、new.target 属性。",
-    "tags": [
-      "es6",
-      "javascript",
-      "class",
-      "constructor",
-      "prototype"
-    ],
+    "tags": ["es6", "javascript", "class", "constructor", "prototype"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Class的继承": {
     "title": "Class的继承",
     "description": "梳理 ES6 Class 继承机制：extends 关键字、super 关键字、类的 prototype 和 __proto__ 属性、extends 的继承目标、原生构造函数的继承。",
-    "tags": [
-      "es6",
-      "javascript",
-      "class",
-      "inheritance",
-      "extends",
-      "super"
-    ],
+    "tags": ["es6", "javascript", "class", "inheritance", "extends", "super"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Let 和 const 命令": {
     "title": "let 与 const 声明命令及其与 var 的差异",
     "description": "梳理 ES6 的 let 和 const 声明命令：基础用法、变量提升、暂时性死区、重复声明、块级作用域、do 表达式。",
-    "tags": [
-      "es6",
-      "javascript",
-      "let",
-      "const",
-      "scope",
-      "tdz"
-    ],
+    "tags": ["es6", "javascript", "let", "const", "scope", "tdz"],
     "authors": []
   },
   "read/javascript/ES6标准入门/ECMAScript6简介": {
     "title": "ECMAScript 6 的由来与规范演进",
     "description": "介绍 ES6 的由来、含义、提案批准流程及发展历史，并讲解 Babel 和 Traceur 转码器的基本用法与配置。",
-    "tags": [
-      "es6",
-      "javascript",
-      "ecmascript",
-      "babel",
-      "traceur"
-    ],
+    "tags": ["es6", "javascript", "ecmascript", "babel", "traceur"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Generator函数的异步应用": {
     "title": "Generator函数的异步应用",
     "description": "梳理 Generator 函数在异步编程中的应用：协程概念、Thunk 函数、Thunkify 模块、co 模块自动执行器，以及与传统回调、Promise 的对比。",
-    "tags": [
-      "es6",
-      "javascript",
-      "generator",
-      "thunk",
-      "async"
-    ],
+    "tags": ["es6", "javascript", "generator", "thunk", "async"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Generator函数的语法": {
     "title": "Generator函数的语法",
     "description": "详解 Generator 函数的语法特性：基本概念、yield 表达式、next 方法参数、for...of 循环、throw/return 方法、yield* 表达式，以及 Generator 函数的 this 含义。",
-    "tags": [
-      "es6",
-      "javascript",
-      "generator",
-      "iterator",
-      "syntax"
-    ],
+    "tags": ["es6", "javascript", "generator", "iterator", "syntax"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Symbol": {
     "title": "Symbol 数据类型与内置 Symbol 值",
     "description": "讲解 ES6 第七种数据类型 Symbol 的定义、特性、作为属性名的用法、消除魔术字符串、Singleton 模块模式，以及 11 个内置 Symbol 值的用途。",
-    "tags": [
-      "es6",
-      "javascript",
-      "symbol",
-      "datatype",
-      "singleton"
-    ],
+    "tags": ["es6", "javascript", "symbol", "datatype", "singleton"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Set和Map数据结构": {
     "title": "Set 与 Map 数据结构及其弱引用版本",
     "description": "讲解 ES6 新增的 Set、Map 数据结构及其弱引用版本 WeakSet、WeakMap 的用法、遍历操作、数据类型转换，以及 WeakMap 在存储私有数据方面的应用。",
-    "tags": [
-      "es6",
-      "javascript",
-      "set",
-      "map",
-      "datastructure"
-    ],
+    "tags": ["es6", "javascript", "set", "map", "datastructure"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Proxy": {
     "title": "Proxy 代理机制与 13 种拦截方法",
     "description": "讲解 ES6 Proxy 代理机制：概述、13 种拦截方法（get/set/apply/has/construct 等）、Proxy.revocable 可撤销代理、this 问题，以及 Reflect 与 Proxy 的配合使用。",
-    "tags": [
-      "es6",
-      "javascript",
-      "proxy",
-      "metaprogramming",
-      "reflect"
-    ],
+    "tags": ["es6", "javascript", "proxy", "metaprogramming", "reflect"],
     "authors": []
   },
   "read/javascript/ES6标准入门/async函数": {
     "title": "async函数",
     "description": "讲解 ES7 async/await 异步编程方案：含义、用法、语法、返回 Promise 对象、错误处理、实现原理、与其他异步方案的对比，以及异步遍历器 Async Iterator。",
-    "tags": [
-      "es7",
-      "javascript",
-      "async",
-      "await",
-      "promise"
-    ],
+    "tags": ["es7", "javascript", "async", "await", "promise"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Reflect": {
     "title": "Reflect",
     "description": "讲解 ES6 Reflect 对象的概述、13 个静态方法（get/set/has/deleteProperty/construct/apply 等）的用法示例，以及与 Proxy 结合实现观察者模式的实例运用。",
-    "tags": [
-      "es6",
-      "javascript",
-      "reflect",
-      "metaprogramming"
-    ],
+    "tags": ["es6", "javascript", "reflect", "metaprogramming"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Promise对象": {
     "title": "Promise对象",
     "description": "讲解 ES6 Promise 异步编程方案：含义、特点、基本用法、原型方法（then/catch/finally）、静态方法（all/race/resolve/reject/try）、部署附加方法 done 和 finally。",
-    "tags": [
-      "es6",
-      "javascript",
-      "promise",
-      "async"
-    ],
+    "tags": ["es6", "javascript", "promise", "async"],
     "authors": []
   },
   "read/javascript/ES6标准入门/Iterator和for...of循环": {
     "title": "Iterator和for...of循环",
     "description": "讲解 ES6 Iterator 遍历器概念、默认 Iterator 接口、调用场合、字符串的 Iterator 接口、与 Generator 函数的关系、return/throw 方法，以及 for...of 循环的用法和与其他遍历语法的比较。",
-    "tags": [
-      "es6",
-      "javascript",
-      "iterator",
-      "for-of",
-      "generator"
-    ],
+    "tags": ["es6", "javascript", "iterator", "for-of", "generator"],
     "authors": []
   },
   "read/vite/深入浅出Vite/前端工程化与 Vite 核心精要：从模块化演进到现代构建实践": {
@@ -463,37 +263,19 @@
   "read/vite/深入浅出Vite/快速上手：如何用 Vite 从零搭建前端项目": {
     "title": "快速上手：如何用 Vite 从零搭建前端项目",
     "description": "Vite 工程落地实践，从环境配置（pnpm）、脚手架初始化到 No-Bundle 核心运行原理与生产构建（Rollup）全流程，阐释开发/生产双环境工程化差异。",
-    "tags": [
-      "vite",
-      "no-bundle",
-      "esbuild",
-      "rollup",
-      "pnpm"
-    ],
+    "tags": ["vite", "no-bundle", "esbuild", "rollup", "pnpm"],
     "authors": []
   },
   "read/vite/深入浅出Vite/样式方案：在 Vite 中接入现代化的 CSS 工程化方案": {
     "title": "样式方案：在 Vite 中接入现代化的 CSS 工程化方案",
     "description": "系统梳理 5 类 CSS 工程化方案（Sass/Less/Stylus、CSS Modules、PostCSS、CSS in JS、Tailwind/Windi CSS），通过实战演示 Vite 零配置接入。",
-    "tags": [
-      "vite",
-      "css",
-      "sass",
-      "postcss",
-      "tailwind"
-    ],
+    "tags": ["vite", "css", "sass", "postcss", "tailwind"],
     "authors": []
   },
   "read/vite/深入浅出Vite/静态资源：在 Vite 中处理各种静态资源？": {
     "title": "静态资源：在 Vite 中处理各种静态资源？",
     "description": "Vite 静态资源工程化全链路，涵盖图片/SVG/JSON/Worker/WASM 开发期加载与生产环境 CDN/内联/压缩/雪碧图优化策略。",
-    "tags": [
-      "vite",
-      "static-resources",
-      "svg",
-      "cdn",
-      "imagemin"
-    ],
+    "tags": ["vite", "static-resources", "svg", "cdn", "imagemin"],
     "authors": []
   },
   "read/vite/深入浅出Vite/预构建：如何玩转秒级依赖预构建的能力？": {
@@ -541,13 +323,7 @@
   "practice/handle/business/富文本编辑器": {
     "title": "富文本编辑器",
     "description": "涵盖 Tinymce 与 vue-quill-editor 的安装配置、界面定制、插件开发及图片上传至服务器的完整实践方案。",
-    "tags": [
-      "tinymce",
-      "quill",
-      "rich-text",
-      "vue",
-      "image-upload"
-    ],
+    "tags": ["tinymce", "quill", "rich-text", "vue", "image-upload"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -559,13 +335,7 @@
   "practice/handle/business/前端操作excel与word": {
     "title": "前端操作 Excel 与 Word",
     "description": "基于 xlsx、docx-preview、docxtemplater 等库实现前端文件解析、生成、模板填充及在线预览的完整方案。",
-    "tags": [
-      "xlsx",
-      "docx",
-      "file-saver",
-      "preview",
-      "template"
-    ],
+    "tags": ["xlsx", "docx", "file-saver", "preview", "template"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -577,13 +347,7 @@
   "practice/handle/business/内嵌iframe与传递消息": {
     "title": "操作内嵌 Iframe 与传递消息",
     "description": "分别基于 postMessage 跨窗口通信与 contentDocument 直接操作两种方案，解决 Iframe 内消息传递、光标插入及数据保存问题。",
-    "tags": [
-      "iframe",
-      "postmessage",
-      "dom",
-      "cross-window",
-      "communication"
-    ],
+    "tags": ["iframe", "postmessage", "dom", "cross-window", "communication"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -592,115 +356,64 @@
       }
     ]
   },
-  "practice/ai/企业级AI应用开发实战(js版)/Function Tool": {
+  "practice/ai/企业级AI应用开发实战/Function Tool": {
     "title": "Function Tool",
     "description": "深入解析大模型 Function Call 机制，涵盖上下文方案缺陷、标准 Function Tool 定义与输出规范、流式 tool_calls 数据拼接、工具执行与结果回传的完整链路。",
-    "tags": [
-      "function-call",
-      "llm",
-      "openai",
-      "sse",
-      "streaming"
-    ],
+    "tags": ["function-call", "llm", "openai", "sse", "streaming"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/前端工具卡片": {
+  "practice/ai/企业级AI应用开发实战/前端工具卡片": {
     "title": "前端工具卡片",
     "description": "阐述 AI 应用中前端预制 UI 卡片的变通实现方案，通过 Function Tool 声明与自定义 cardName 属性下发前端卡片渲染指令。",
-    "tags": [
-      "function-call",
-      "card",
-      "ui",
-      "llm"
-    ],
+    "tags": ["function-call", "card", "ui", "llm"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/Token 消耗优化": {
+  "practice/ai/企业级AI应用开发实战/Token 消耗优化": {
     "title": "Token 消耗优化",
     "description": "分析大模型 Token 消耗机制，提供限制对话长度、AI 总结截取内容、RAG 向量检索等优化方案，降低 API 调用成本。",
-    "tags": [
-      "token",
-      "llm",
-      "optimization",
-      "rag"
-    ],
+    "tags": ["token", "llm", "optimization", "rag"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/上下文的威力": {
+  "practice/ai/企业级AI应用开发实战/上下文的威力": {
     "title": "上下文的威力",
     "description": "阐述通过上下文提示词约束大模型回答的实践方法，涵盖违禁问题过滤、回答风格控制、幻觉约束、逻辑步骤约束等核心技巧。",
-    "tags": [
-      "prompt-engineering",
-      "llm",
-      "context",
-      "best-practice"
-    ],
+    "tags": ["prompt-engineering", "llm", "context", "best-practice"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/前端界面": {
+  "practice/ai/企业级AI应用开发实战/前端界面": {
     "title": "前端界面",
     "description": "从零搭建 AI 聊天前端界面，涵盖数据定义、界面布局、增量更新优化、多用户会话管理及前后端接口联调的全链路实践。",
-    "tags": [
-      "chat",
-      "vue",
-      "ui",
-      "session-management"
-    ],
+    "tags": ["chat", "vue", "ui", "session-management"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/大模型接口": {
+  "practice/ai/企业级AI应用开发实战/大模型接口": {
     "title": "大模型接口",
     "description": "梳理国内大模型接口厂商类型、HTTP 请求与响应格式、role 与 content 结构、choices 解析及常见答疑，帮助快速上手大模型 API 调用。",
-    "tags": [
-      "llm",
-      "api",
-      "http",
-      "openai"
-    ],
+    "tags": ["llm", "api", "http", "openai"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/提示词工程": {
+  "practice/ai/企业级AI应用开发实战/提示词工程": {
     "title": "提示词工程",
     "description": "系统介绍提示词工程的基本要素、高级要素及上下文文档编写方法，涵盖角色扮演、举例、分隔符、思考步骤等核心技巧。",
-    "tags": [
-      "prompt-engineering",
-      "llm",
-      "context",
-      "best-practice"
-    ],
+    "tags": ["prompt-engineering", "llm", "context", "best-practice"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/搭建服务器": {
+  "practice/ai/企业级AI应用开发实战/搭建服务器": {
     "title": "搭建服务器",
     "description": "从零搭建 Node.js Express 服务器代理大模型 API 请求，涵盖 OpenAI SDK 使用、fetch 拦截调试、消息历史管理及流式传输基础。",
-    "tags": [
-      "nodejs",
-      "express",
-      "openai",
-      "server"
-    ],
+    "tags": ["nodejs", "express", "openai", "server"],
     "authors": []
   },
-  "practice/ai/企业级AI应用开发实战(js版)/流式传输": {
+  "practice/ai/企业级AI应用开发实战/流式传输": {
     "title": "流式传输",
     "description": "对比原生 EventSource 与 fetch-event-source 两种 SSE 方案，详解流式接口定义、数据格式解析、前后端代码改造及生产环境最佳实践。",
-    "tags": [
-      "sse",
-      "streaming",
-      "llm",
-      "fetch"
-    ],
+    "tags": ["sse", "streaming", "llm", "fetch"],
     "authors": []
   },
   "practice/handle/business/元素不定大小溢出隐藏": {
     "title": "元素不定大小隐藏做溢出隐藏",
     "description": "基于 IntersectionObserver API 实现不定高度元素的溢出检测与隐藏，动态计算可见元素数量并显示 +N 标记。",
-    "tags": [
-      "intersection-observer",
-      "dom",
-      "overflow",
-      "javascript"
-    ],
+    "tags": ["intersection-observer", "dom", "overflow", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -712,12 +425,7 @@
   "practice/handle/business/前端下载后端传输的文件": {
     "title": "前端下载后端传输的文件",
     "description": "覆盖直接打开、a 标签 download、file-saver 三种下载方案，详解 createObjectURL、msSaveBlob、download 属性等前置知识及代码实操。",
-    "tags": [
-      "download",
-      "blob",
-      "file",
-      "javascript"
-    ],
+    "tags": ["download", "blob", "file", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -729,12 +437,7 @@
   "practice/handle/business/前端文件上传与相关操作": {
     "title": "前端文件上传与相关操作",
     "description": "系统梳理前端文件上传的前置知识：files、Blob、FormData、FileReader 等核心对象，涵盖单多文件上传、切片上传、断点续传等实践方案。",
-    "tags": [
-      "upload",
-      "blob",
-      "formdata",
-      "filereader"
-    ],
+    "tags": ["upload", "blob", "formdata", "filereader"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -746,12 +449,7 @@
   "practice/handle/business/前端滚动锚点注意事项": {
     "title": "前端滚动锚点注意事项",
     "description": "对比 scrollIntoView、scrollTo、scrollBy、a 锚点链接四种方案，分析 Vue/React 项目中滚动锚点的常见问题与注意事项。",
-    "tags": [
-      "scroll",
-      "anchor",
-      "vue",
-      "react"
-    ],
+    "tags": ["scroll", "anchor", "vue", "react"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -763,12 +461,7 @@
   "practice/handle/business/权限控制": {
     "title": "Vue 项目权限控制",
     "description": "基于 Vue Router 动态路由与导航守卫，实现后端返回路由规则的权限控制，涵盖路由格式化、addRoute 动态添加、重置路由及按钮权限管理。",
-    "tags": [
-      "vue",
-      "router",
-      "permission",
-      "vuex"
-    ],
+    "tags": ["vue", "router", "permission", "vuex"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -780,12 +473,7 @@
   "practice/handle/business/相似样式组件优雅实现": {
     "title": "从一个需求出发如何更优雅写代码",
     "description": "从一个商品推荐栏目需求出发，对比 v-if、函数返回、JSX 组件、修改源数据四种方案，分析各自优缺点及适用场景。",
-    "tags": [
-      "vue",
-      "jsx",
-      "component",
-      "optimization"
-    ],
+    "tags": ["vue", "jsx", "component", "optimization"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -797,12 +485,7 @@
   "practice/handle/business/自动引入依赖": {
     "title": "摆脱手动依赖引入，自动引入依赖",
     "description": "详解 unplugin-auto-import 与 unplugin-vue-components 的配置方法，涵盖本地工具方法、第三方库、Vue 组件及自定义组件库的自动引入规则。",
-    "tags": [
-      "vite",
-      "auto-import",
-      "vue",
-      "plugin"
-    ],
+    "tags": ["vite", "auto-import", "vue", "plugin"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -814,12 +497,7 @@
   "practice/handle/element/vue动态表单实现原理": {
     "title": "动态表单实现原理",
     "description": "从基础封装到参数精简、事件绑定、组件自定义、插槽使用，逐步讲解 Vue 动态表单的完整实现方案。",
-    "tags": [
-      "vue",
-      "form",
-      "dynamic",
-      "element-plus"
-    ],
+    "tags": ["vue", "form", "dynamic", "element-plus"],
     "authors": [
       {
         "author": "远方os",
@@ -831,12 +509,7 @@
   "practice/handle/element/页码列表组件封装思路": {
     "title": "页码列表组件封装思路",
     "description": "以 Element Plus 表格和分页器为基础，讲解如何封装业务组件，涵盖翻页逻辑、表格子行、操作按钮等场景的简化方案。",
-    "tags": [
-      "element-plus",
-      "table",
-      "pagination",
-      "component"
-    ],
+    "tags": ["element-plus", "table", "pagination", "component"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -848,12 +521,7 @@
   "practice/handle/element/组合式函数封装": {
     "title": "组合式函数封装",
     "description": "从事件绑定需求出发，逐步封装通用 useEvent 组合式函数，涵盖 v-if 场景、window 默认、手动销毁、函数重载等边界处理。",
-    "tags": [
-      "vue",
-      "composable",
-      "event",
-      "typescript"
-    ],
+    "tags": ["vue", "composable", "event", "typescript"],
     "authors": [
       {
         "author": "远方os",
@@ -870,12 +538,7 @@
   "practice/handle/element/二次封装组件库组件": {
     "title": "Vue3 + TS 二次封装组件库组件",
     "description": "从 props 穿透、插槽穿透、组件方法暴露三个维度，详解 Vue3 二次封装 Element Plus 组件的多种方案，包括 Proxy 代理、exposed 暴露等高级技巧。",
-    "tags": [
-      "vue3",
-      "typescript",
-      "element-plus",
-      "二次封装"
-    ],
+    "tags": ["vue3", "typescript", "element-plus", "二次封装"],
     "authors": [
       {
         "author": "远方os",
@@ -897,12 +560,7 @@
   "practice/handle/element/二次封装el-dialog学习重复小组件处理经验": {
     "title": "二次封装 el-dialog 学习 Vue 重复小组件处理经验",
     "description": "对比 render、JSX、h 与 createApp 三种方案，讲解如何像 ElMessageBox 一样命令式调用弹窗组件，解决重复小组件的封装问题。",
-    "tags": [
-      "vue",
-      "dialog",
-      "jsx",
-      "createApp"
-    ],
+    "tags": ["vue", "dialog", "jsx", "createApp"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -919,12 +577,7 @@
   "practice/handle/element/二次封装el-button实现优雅loading效果": {
     "title": "二次封装 el-button 优雅实现 loading 效果",
     "description": "解决多按钮 loading 状态重复代码问题，通过 useAttrs 和 inheritAttrs 二次封装 el-button，实现点击事件自动 loading。",
-    "tags": [
-      "vue",
-      "element-plus",
-      "button",
-      "loading"
-    ],
+    "tags": ["vue", "element-plus", "button", "loading"],
     "authors": [
       {
         "author": "远方os",
@@ -936,12 +589,7 @@
   "practice/handle/element/组件设计技巧": {
     "title": "组件设计技巧",
     "description": "从样式、模板、行为、props 四个维度总结 Vue 组件设计经验，涵盖低权值 CSS、插槽分割、行为周期拆分、数据定义等实用技巧。",
-    "tags": [
-      "vue",
-      "component",
-      "design",
-      "slot"
-    ],
+    "tags": ["vue", "component", "design", "slot"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -953,12 +601,7 @@
   "practice/handle/element/组件库搭建": {
     "title": "组件库搭建",
     "description": "从零搭建一个 Vue3 组件库的完整流程，涵盖 Workspace 配置、全局注册、局部注册、Vite 打包配置及 npm 发布。",
-    "tags": [
-      "vue3",
-      "component-library",
-      "vite",
-      "npm"
-    ],
+    "tags": ["vue3", "component-library", "vite", "npm"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -970,12 +613,7 @@
   "practice/handle/element/第三方插件组合式函数封装": {
     "title": "第三方插件封装组合式函数",
     "description": "以 Sortable 拖拽插件为例，讲解如何将第三方插件封装为 Vue 组合式函数，支持数据同步更新、自定义配置和实例获取。",
-    "tags": [
-      "vue",
-      "composable",
-      "sortable",
-      "plugin"
-    ],
+    "tags": ["vue", "composable", "sortable", "plugin"],
     "authors": [
       {
         "author": "远方os",
@@ -987,12 +625,7 @@
   "practice/handle/element/二封el表格组件无限滚动": {
     "title": "通过 el-table 实现多数据完美无限滚动效果",
     "description": "对比触底加载与固定数量渲染两种方案，通过自定义指令实现 el-table 大数据量下的丝滑无限滚动体验。",
-    "tags": [
-      "element-plus",
-      "table",
-      "scroll",
-      "directive"
-    ],
+    "tags": ["element-plus", "table", "scroll", "directive"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1004,12 +637,7 @@
   "practice/handle/element/二封el日历组件": {
     "title": "二次封装 el 日历组件",
     "description": "通过 CSS 改造和 JSX render 函数，对 el-calendar 进行 UI 和逻辑层面的二次封装，实现待办事项标记与展示。",
-    "tags": [
-      "element-plus",
-      "calendar",
-      "jsx",
-      "css"
-    ],
+    "tags": ["element-plus", "calendar", "jsx", "css"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1021,12 +649,7 @@
   "practice/handle/element/二封el下拉自定义折叠数量": {
     "title": "通过 el-select 实现自定义省略折叠数量",
     "description": "面对 el-select 多选折叠不满足需求的问题，通过 CSS 隐藏和 JavaScript 原生 DOM 操作两种方案实现自定义折叠数量显示。",
-    "tags": [
-      "element-plus",
-      "select",
-      "css",
-      "javascript"
-    ],
+    "tags": ["element-plus", "select", "css", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1038,12 +661,7 @@
   "practice/handle/combat/需求架构设计并优雅实现": {
     "title": "需求架构设计并优雅实现",
     "description": "从需求分析到模块拆分，以事件观察者模式为核心，设计可扩展的前端架构方案，涵盖模块职责划分与消息传递机制。",
-    "tags": [
-      "architecture",
-      "design-pattern",
-      "observer",
-      "vue"
-    ],
+    "tags": ["architecture", "design-pattern", "observer", "vue"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1055,12 +673,7 @@
   "practice/handle/combat/状态思维应对多变页面": {
     "title": "通过状态思维应对多变页面",
     "description": "将复杂多变的页面通过状态归纳法简化为有限状态集，用数据驱动视图渲染，避免大量条件判断导致的代码膨胀。",
-    "tags": [
-      "state-machine",
-      "vue",
-      "data-driven",
-      "design-pattern"
-    ],
+    "tags": ["state-machine", "vue", "data-driven", "design-pattern"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1072,12 +685,7 @@
   "practice/handle/combat/有用的TS项目技巧": {
     "title": "实战中有用的 TypeScript 项目技巧",
     "description": "系统梳理 TypeScript 在实际项目中的实用技巧，涵盖第三方库类型提取、基于已有类型快速生成新类型、Omit/Pick 工具类型等。",
-    "tags": [
-      "typescript",
-      "utility-types",
-      "type-extraction",
-      "best-practice"
-    ],
+    "tags": ["typescript", "utility-types", "type-extraction", "best-practice"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1089,13 +697,7 @@
   "practice/handle/combat/复杂联动表单": {
     "title": "Vue 复杂联动表单",
     "description": "以投放区域联动表单为案例，梳理数据流向与页面架构，通过单一数据源 formData 实现多模块联动，涵盖下拉框联动、表格数据同步、子组件数据暴露等核心技巧。",
-    "tags": [
-      "vue",
-      "form",
-      "data-flow",
-      "element-plus",
-      "defineExpose"
-    ],
+    "tags": ["vue", "form", "data-flow", "element-plus", "defineExpose"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1107,13 +709,7 @@
   "practice/handle/combat/动态列表学习数据思维": {
     "title": "通过动态列表学习数据思维",
     "description": "通过动态表格列显隐需求，讲解数据与视图分离的设计思维，对比数组配置与对象+状态两种方案，涵盖 render 函数、JSX 组件、本地存储持久化等实践。",
-    "tags": [
-      "vue",
-      "table",
-      "data-driven",
-      "render",
-      "localStorage"
-    ],
+    "tags": ["vue", "table", "data-driven", "render", "localStorage"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1125,13 +721,7 @@
   "practice/handle/combat/动图动效方案": {
     "title": "前端动图动效方案",
     "description": "汇总前端动图与动效实现方案，图片方案对比 GIF、aPNG、WebP、AVIF 四种格式及降级策略，动画方案对比 CSS、Canvas、Lottie 的适用场景与兼容性。",
-    "tags": [
-      "animation",
-      "image",
-      "lottie",
-      "webp",
-      "css3"
-    ],
+    "tags": ["animation", "image", "lottie", "webp", "css3"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1143,11 +733,7 @@
   "practice/idea/js/promise/write/手写Promise静态方法": {
     "title": "静态方法",
     "description": "手写实现 Promise.resolve、Promise.reject、Promise.try、Promise.all 等静态方法，对照 MDN 规范逐步实现并说明核心逻辑。",
-    "tags": [
-      "promise",
-      "javascript",
-      "handwriting"
-    ],
+    "tags": ["promise", "javascript", "handwriting"],
     "authors": [
       {
         "author": "远方os",
@@ -1164,11 +750,7 @@
   "practice/idea/js/promise/write/手写Promise类与.then": {
     "title": "类与 .then",
     "description": "手写实现 Promise 类与 .then 方法，对照 Promise A+ 规范逐步实现核心逻辑，涵盖状态管理、thenable 处理等细节。",
-    "tags": [
-      "promise",
-      "javascript",
-      "handwriting"
-    ],
+    "tags": ["promise", "javascript", "handwriting"],
     "authors": [
       {
         "author": "远方os",
@@ -1190,11 +772,7 @@
   "practice/idea/js/promise/write/手写Promise方法catch与finally": {
     "title": ".catch 与 .finally",
     "description": "手写实现 Promise.prototype.catch 与 Promise.prototype.finally 方法，在已有 Promise 类基础上扩展，对照 ES6 规范说明实现细节。",
-    "tags": [
-      "promise",
-      "javascript",
-      "handwriting"
-    ],
+    "tags": ["promise", "javascript", "handwriting"],
     "authors": [
       {
         "author": "远方os",
@@ -1206,11 +784,7 @@
   "practice/idea/js/promise/高量级任务执行优化": {
     "title": "高量级任务执行优化",
     "description": "分析高量级任务阻塞主线程的问题，通过时间切片、requestIdleCallback 等方案优化任务执行，避免页面卡顿。",
-    "tags": [
-      "performance",
-      "javascript",
-      "optimization"
-    ],
+    "tags": ["performance", "javascript", "optimization"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1222,12 +796,7 @@
   "practice/idea/js/promise/请求取消abort": {
     "title": "请求取消",
     "description": "介绍通过 AbortController 取消 Axios 与 Fetch 请求的方法，说明请求取消的底层原理与应用场景。",
-    "tags": [
-      "axios",
-      "fetch",
-      "abort",
-      "javascript"
-    ],
+    "tags": ["axios", "fetch", "abort", "javascript"],
     "authors": [
       {
         "author": "远方os",
@@ -1239,11 +808,7 @@
   "practice/idea/js/promise/消除异步传染性": {
     "title": "消除异步传染性",
     "description": "分析 async/await 的传染性问题，探讨如何在不改变函数签名的情况下消除异步传染，实现同步化调用。",
-    "tags": [
-      "async",
-      "promise",
-      "javascript"
-    ],
+    "tags": ["async", "promise", "javascript"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1255,11 +820,7 @@
   "practice/idea/js/promise/并发请求封装": {
     "title": "并发请求封装",
     "description": "介绍前端并发请求的封装方法，涵盖并发控制、失败重试等场景，实现多个请求同时发送并统一处理结果。",
-    "tags": [
-      "promise",
-      "concurrency",
-      "javascript"
-    ],
+    "tags": ["promise", "concurrency", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1271,11 +832,7 @@
   "practice/idea/js/promise/并发任务控制": {
     "title": "并发任务控制",
     "description": "介绍前端并发任务控制的方法，通过 Promise 实现任务队列，控制同时执行的任务数量，避免资源过载。",
-    "tags": [
-      "promise",
-      "concurrency",
-      "javascript"
-    ],
+    "tags": ["promise", "concurrency", "javascript"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1292,11 +849,7 @@
   "practice/idea/js/promise/如何避免相同的请求重复发送": {
     "title": "如何避免相同的请求重复发送",
     "description": "介绍如何通过缓存请求结果避免相同请求重复发送，实现多个组件共享同一请求结果，减少资源浪费。",
-    "tags": [
-      "axios",
-      "cache",
-      "javascript"
-    ],
+    "tags": ["axios", "cache", "javascript"],
     "authors": [
       {
         "author": "远方os",
@@ -1308,11 +861,7 @@
   "practice/idea/js/promise/Axios二次封装": {
     "title": "Axios 二次封装",
     "description": "介绍 Axios 二次封装的常见实践，涵盖全局配置、请求拦截、响应拦截、错误处理等，提升代码复用性与可维护性。",
-    "tags": [
-      "axios",
-      "http",
-      "javascript"
-    ],
+    "tags": ["axios", "http", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1339,11 +888,7 @@
   "practice/idea/vue/项目对render和jsx的妙用": {
     "title": "Vue 项目对 render 和 jsx 的妙用",
     "description": "介绍 Vue 组件中 render 函数与 JSX 语法的使用场景，说明在 template 难以表达复杂逻辑时，如何用 render/jsx 实现更灵活的组件渲染。",
-    "tags": [
-      "vue",
-      "render",
-      "jsx"
-    ],
+    "tags": ["vue", "render", "jsx"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1355,11 +900,7 @@
   "practice/idea/vue/项目中TS意义与麻烦": {
     "title": "Vue 项目中 TS 意义与麻烦",
     "description": "分享 TypeScript 在 Vue 项目中的实际价值与常见问题，涵盖公共方法类型提示、组件 Props 类型校验、第三方库类型检测等场景。",
-    "tags": [
-      "vue",
-      "typescript",
-      "type"
-    ],
+    "tags": ["vue", "typescript", "type"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1371,11 +912,7 @@
   "practice/idea/optimize/项目速度优化": {
     "title": "优化项目速度",
     "description": "介绍通过 requestAnimationFrame 时间切片与 Web Worker 多线程两种方案优化项目速度，避免长任务阻塞渲染。",
-    "tags": [
-      "performance",
-      "optimization",
-      "javascript"
-    ],
+    "tags": ["performance", "optimization", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1392,11 +929,7 @@
   "practice/idea/optimize/页面加载优化": {
     "title": "页面加载与反应慢排查与解决方案",
     "description": "以网易云音乐为例，介绍通过 Chrome Performance 面板排查页面加载速度的方法，分析资源加载、代码执行、页面绘制三阶段耗时。",
-    "tags": [
-      "performance",
-      "debugging",
-      "chrome"
-    ],
+    "tags": ["performance", "debugging", "chrome"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1408,11 +941,7 @@
   "practice/idea/optimize/资源加载优化": {
     "title": "资源加载优化",
     "description": "介绍首屏资源加载优化策略，涵盖异步加载、prefetch 预加载、图片优化等方案，从资源大小与网速两方面加速页面加载。",
-    "tags": [
-      "performance",
-      "optimization",
-      "lazy-load"
-    ],
+    "tags": ["performance", "optimization", "lazy-load"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1429,11 +958,7 @@
   "practice/idea/optimize/打包优化": {
     "title": "打包优化",
     "description": "介绍项目构建速度优化方法，从减少处理内容数量与提高处理效率两方面入手，涵盖 include/exclude 配置、DLL 优化等策略。",
-    "tags": [
-      "webpack",
-      "build",
-      "optimization"
-    ],
+    "tags": ["webpack", "build", "optimization"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1445,11 +970,7 @@
   "practice/idea/optimize/性能优化": {
     "title": "性能优化",
     "description": "汇总前端性能优化方案，涵盖首屏加载优化、缓存优化、渲染优化、长任务拆分四大方向，总结实用优化策略。",
-    "tags": [
-      "performance",
-      "optimization",
-      "javascript"
-    ],
+    "tags": ["performance", "optimization", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1466,11 +987,7 @@
   "practice/idea/js/异步数据竞态取消": {
     "title": "异步数据竞态取消",
     "description": "分析异步数据竞态问题的成因与解决方案，通过封装取消函数实现请求切换时自动抛弃旧请求，确保展示最新数据。",
-    "tags": [
-      "async",
-      "abort",
-      "javascript"
-    ],
+    "tags": ["async", "abort", "javascript"],
     "authors": [
       {
         "author": "远方os",
@@ -1482,10 +999,7 @@
   "practice/idea/js/属性描述符": {
     "title": "属性描述符",
     "description": "介绍 JavaScript 对象属性描述符的概念，涵盖 value、writable、enumerable、configurable 四大属性及 getter/setter 访问器。",
-    "tags": [
-      "javascript",
-      "object"
-    ],
+    "tags": ["javascript", "object"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1502,11 +1016,7 @@
   "practice/idea/js/如何判断对象是否存在循环引用": {
     "title": "如何判断对象是否存在循环引用",
     "description": "介绍循环引用的概念与判断方法，通过 WeakMap 或 Set 记录已访问对象，检测对象属性是否引用了自身。",
-    "tags": [
-      "javascript",
-      "object",
-      "circular"
-    ],
+    "tags": ["javascript", "object", "circular"],
     "authors": [
       {
         "author": "远方os",
@@ -1518,11 +1028,7 @@
   "practice/idea/js/垃圾回收与内存泄漏": {
     "title": "垃圾回收与内存泄漏",
     "description": "介绍 JavaScript 垃圾回收机制与常见内存泄漏场景，涵盖引用计数、标记清除算法及 console.log、闭包等导致泄漏的排查方法。",
-    "tags": [
-      "javascript",
-      "memory",
-      "gc"
-    ],
+    "tags": ["javascript", "memory", "gc"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1539,10 +1045,7 @@
   "practice/idea/js/判断是否是数组": {
     "title": "判断是否是数组",
     "description": "对比 Object.prototype.toString、instanceof、Array.isArray 三种数组判断方法的差异与适用场景。",
-    "tags": [
-      "javascript",
-      "array"
-    ],
+    "tags": ["javascript", "array"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1554,11 +1057,7 @@
   "practice/idea/js/toFixed因精确度产生bug": {
     "title": "toFixed 结果因精确度产生 bug",
     "description": "分析 toFixed 方法因浮点数精度问题产生错误结果的原理，说明 IEEE 754 标准下计算机存储浮点数的局限性。",
-    "tags": [
-      "javascript",
-      "number",
-      "precision"
-    ],
+    "tags": ["javascript", "number", "precision"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1570,11 +1069,7 @@
   "practice/idea/js/log对象时需要注意的坑": {
     "title": "console.log 对象时需要注意的坑",
     "description": "说明 console.log 打印对象时显示最终状态而非打印时状态的问题，并给出 JSON.stringify 等解决方案。",
-    "tags": [
-      "javascript",
-      "debugging",
-      "console"
-    ],
+    "tags": ["javascript", "debugging", "console"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1586,11 +1081,7 @@
   "practice/idea/js/js深度克隆": {
     "title": "js 深度克隆",
     "description": "逐步实现深度克隆函数，从原始值到引用类型，处理数组、对象、循环引用、特殊类型等边界情况。",
-    "tags": [
-      "javascript",
-      "object",
-      "clone"
-    ],
+    "tags": ["javascript", "object", "clone"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1602,11 +1093,7 @@
   "practice/idea/js/js执行顺序和异步实战技巧": {
     "title": "吃透 js 执行顺序以及异步实战管理技巧",
     "description": "梳理 JavaScript 事件循环、宏任务与微任务的执行顺序，总结异步编程的实战管理技巧。",
-    "tags": [
-      "javascript",
-      "event-loop",
-      "async"
-    ],
+    "tags": ["javascript", "event-loop", "async"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1618,11 +1105,7 @@
   "practice/idea/js/Proxy与defineProperty": {
     "title": "Proxy 与 defineProperty",
     "description": "对比 Proxy 与 Object.defineProperty 的差异，说明 Proxy 在拦截能力、数组监听、性能等方面的优势，以及 Vue3 选择 Proxy 的原因。",
-    "tags": [
-      "javascript",
-      "proxy",
-      "vue"
-    ],
+    "tags": ["javascript", "proxy", "vue"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1639,11 +1122,7 @@
   "practice/idea/js/LocalStorage封装": {
     "title": "LocalStorage 封装",
     "description": "介绍二次封装 LocalStorage 的实践，涵盖 Key 命名防污染、时效性设置、敏感信息加密、版本更替、SSR 兼容等设计要点。",
-    "tags": [
-      "javascript",
-      "storage",
-      "encapsulation"
-    ],
+    "tags": ["javascript", "storage", "encapsulation"],
     "authors": [
       {
         "author": "林三心不学挖掘机",
@@ -1655,11 +1134,7 @@
   "practice/idea/js/algorithm/LRU缓存算法": {
     "title": "LRU 缓存算法",
     "description": "介绍 LRU（最近最少使用）缓存淘汰算法的原理与实现，通过数组模拟缓存读写过程，说明淘汰策略与访问字段更新机制。",
-    "tags": [
-      "algorithm",
-      "cache",
-      "javascript"
-    ],
+    "tags": ["algorithm", "cache", "javascript"],
     "authors": [
       {
         "author": "渡一教育",
@@ -1671,11 +1146,7 @@
   "practice/idea/js/class/类的多态": {
     "title": "类的多态",
     "description": "介绍面向对象多态的含义与使用场景，以钉钉登录与微信登录为例，展示父类定义抽象方法、子类各自实现的多态模式。",
-    "tags": [
-      "oop",
-      "class",
-      "typescript"
-    ],
+    "tags": ["oop", "class", "typescript"],
     "authors": [
       {
         "author": "远方os",
@@ -1687,11 +1158,7 @@
   "practice/idea/js/design/设计模式": {
     "title": "设计模式",
     "description": "汇总常见设计模式的概念与实践，涵盖工厂模式、观察者模式、发布订阅模式等，说明各模式在代码稳定性、维护性与规范性方面的价值。",
-    "tags": [
-      "design-pattern",
-      "javascript",
-      "architecture"
-    ],
+    "tags": ["design-pattern", "javascript", "architecture"],
     "authors": [
       {
         "author": "Sunshine_Lin",
@@ -1713,12 +1180,7 @@
   "practice/idea/js/design/观察者模式实现视频列表只允许单个视频播放": {
     "title": "优化案例：视频列表只允许单个视频播放",
     "description": "以多人协作的视频列表项目为例，展示如何用观察者模式实现视频互斥播放，在不引入 Pinia/Vuex 等状态管理库的前提下，实现跨组件通信。",
-    "tags": [
-      "design-pattern",
-      "observer",
-      "vue",
-      "video"
-    ],
+    "tags": ["design-pattern", "observer", "vue", "video"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1730,12 +1192,7 @@
   "practice/idea/js/design/组合模式实现商品卡不同类型": {
     "title": "优化案例：商品卡不同类型代码如何实现",
     "description": "以多类型商品卡片为例，展示如何用组合模式设计组件结构，在保证复用性的同时兼顾可扩展性，应对类型不断增加的需求。",
-    "tags": [
-      "design-pattern",
-      "composite",
-      "vue",
-      "component"
-    ],
+    "tags": ["design-pattern", "composite", "vue", "component"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1747,12 +1204,7 @@
   "practice/idea/js/design/单例模式实现请求的复用与兼容": {
     "title": "优化案例：请求的复用与兼容",
     "description": "以 APP 混合开发场景为例，展示如何用单例模式和适配器模式实现请求模块的复用与兼容，统一不同环境下的请求接口。",
-    "tags": [
-      "design-pattern",
-      "adapter",
-      "singleton",
-      "javascript"
-    ],
+    "tags": ["design-pattern", "adapter", "singleton", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1764,11 +1216,7 @@
   "practice/handle/test/图片预加载插件": {
     "title": "图片预加载",
     "description": "介绍图片预加载的实现方式，包括 HTML link preload 标签与 JavaScript Image 对象两种方案，并说明其作为性能优化手段的应用场景。",
-    "tags": [
-      "image",
-      "performance",
-      "preload"
-    ],
+    "tags": ["image", "performance", "preload"],
     "authors": [
       {
         "author": "远方os",
@@ -1780,12 +1228,7 @@
   "practice/handle/test/前端部署与缓存管理": {
     "title": "前端部署与缓存管理",
     "description": "讲解前端项目部署后的工作流程与缓存管理策略，结合 Node 服务器实践说明强缓存与协商缓存的配置方法，确保静态资源更新的同时合理利用缓存。",
-    "tags": [
-      "deploy",
-      "cache",
-      "nodejs",
-      "nginx"
-    ],
+    "tags": ["deploy", "cache", "nodejs", "nginx"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1802,12 +1245,7 @@
   "practice/handle/test/前端自动化测试": {
     "title": "前端自动化测试",
     "description": "介绍基于无头浏览器（Puppeteer）的前端自动化性能测试方案，涵盖脚本编写、全局指令配置、页面访问模拟及性能指标采集等完整流程。",
-    "tags": [
-      "testing",
-      "puppeteer",
-      "nodejs",
-      "performance"
-    ],
+    "tags": ["testing", "puppeteer", "nodejs", "performance"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1819,12 +1257,7 @@
   "practice/handle/test/前端环境变量使用和原理": {
     "title": "前端环境变量使用和原理",
     "description": "介绍前端环境变量的用途与本质，对比 Vite、Vue CLI、Webpack 三种脚手架中环境变量的定义与读取方式，并说明 .env 文件优先级及 --mode 覆盖机制。",
-    "tags": [
-      "env",
-      "vite",
-      "webpack",
-      "vue"
-    ],
+    "tags": ["env", "vite", "webpack", "vue"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1836,13 +1269,7 @@
   "practice/handle/test/前端代码风格定制": {
     "title": "前端代码风格定制",
     "description": "介绍 ESLint 核心配置与规则定制，涵盖 extends、rules、plugins 三大配置项，以及集成到 Webpack、Vite、VSCode、Git 的实操方法，最后通过自定义插件实现团队专属代码规范。",
-    "tags": [
-      "eslint",
-      "code-style",
-      "ast",
-      "webpack",
-      "vite"
-    ],
+    "tags": ["eslint", "code-style", "ast", "webpack", "vite"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1854,11 +1281,7 @@
   "practice/handle/test/前端Bug调试指南": {
     "title": "前端 Bug 调试指南",
     "description": "汇总前端开发中常见的报错类型与排查方法，涵盖取值调用报错、解析错误、资源引入错误、语法错误、请求错误及跨域问题，并总结步骤推测、删除代码、console、debugger 等核心调试思路。",
-    "tags": [
-      "debugging",
-      "bug",
-      "javascript"
-    ],
+    "tags": ["debugging", "bug", "javascript"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1870,11 +1293,7 @@
   "practice/handle/combat/前端工具函数开发": {
     "title": "前端工具函数开发",
     "description": "从一个单位转换需求出发，逐步改进一个工具函数的扩展性、方便性与健壮性，涵盖 Map 映射、动态参数合并、记忆功能、类型校验等前端工具函数封装的最佳实践。",
-    "tags": [
-      "javascript",
-      "utility",
-      "refactoring"
-    ],
+    "tags": ["javascript", "utility", "refactoring"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1886,12 +1305,7 @@
   "practice/handle/combat/不同尺寸自适应": {
     "title": "前端不同屏幕尺寸自适应与大屏移动端开发",
     "description": "总结前端自适应方案，涵盖 rem、vw、vh、百分比等单位的原理与适用场景，以及 PostCSS 插件自动转换、媒体查询、大屏可视化等实战技巧。",
-    "tags": [
-      "responsive",
-      "rem",
-      "postcss",
-      "css"
-    ],
+    "tags": ["responsive", "rem", "postcss", "css"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1903,12 +1317,7 @@
   "practice/handle/combat/websocket实时进度": {
     "title": "websocket 实时进度",
     "description": "记录通过 WebSocket 协议实现任务进度实时推送的完整方案，涵盖连接建立、消息收发、进度分段展示、断线重连、定时心跳探测及服务端升级实现等核心环节。",
-    "tags": [
-      "websocket",
-      "realtime",
-      "progress",
-      "nodejs"
-    ],
+    "tags": ["websocket", "realtime", "progress", "nodejs"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1920,12 +1329,7 @@
   "practice/idea/vue/customRef封装全局loading": {
     "title": "customRef 实现全局 loading 封装",
     "description": "利用 Vue 的 customRef API 实现并发请求安全的全局 loading 状态管理，通过 loadingCount 计数器解决多请求并发时 loading 状态提前消失的问题。",
-    "tags": [
-      "vue",
-      "customRef",
-      "loading",
-      "composable"
-    ],
+    "tags": ["vue", "customRef", "loading", "composable"],
     "authors": [
       {
         "author": "远方os",
@@ -1937,13 +1341,7 @@
   "practice/idea/vue/nextTick": {
     "title": "$nextTick",
     "description": "深入剖析 Vue 的 $nextTick 异步更新机制，从源码层面解读宏任务与微任务的选择策略，涵盖 Promise、setImmediate、MessageChannel 等异步调度方案。",
-    "tags": [
-      "vue",
-      "nextTick",
-      "async",
-      "dom",
-      "source-code"
-    ],
+    "tags": ["vue", "nextTick", "async", "dom", "source-code"],
     "authors": [
       {
         "author": "远方os",
@@ -1960,25 +1358,13 @@
   "practice/idea/vue/provide和inject的context封装": {
     "title": "provide 和 inject 的 context 封装",
     "description": "借鉴 reka-ui 和 ant-design-vue 的源码实现，封装类型安全的 provide/inject 上下文工具函数，通过 Symbol 生成唯一 InjectionKey 解决 key 冲突与类型推导问题。",
-    "tags": [
-      "vue",
-      "provide",
-      "inject",
-      "context",
-      "typescript"
-    ],
+    "tags": ["vue", "provide", "inject", "context", "typescript"],
     "authors": []
   },
   "practice/idea/vue/ref和reactive在使用上的区别": {
     "title": "ref 和 reactive 在使用上的区别",
     "description": "从源码层面深入剖析 ref 与 reactive 的实现原理，涵盖 RefImpl 类、Proxy 代理、toReactive 转换、shallowRef 浅层响应式等核心机制，给出直接赋值与修改属性的选择策略。",
-    "tags": [
-      "vue3",
-      "ref",
-      "reactive",
-      "reactivity",
-      "source-code"
-    ],
+    "tags": ["vue3", "ref", "reactive", "reactivity", "source-code"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -1995,13 +1381,7 @@
   "practice/idea/vue/useTemplateRef实现原理": {
     "title": "useTemplateRef 实现原理",
     "description": "拆解 Vue 3.5 新增的 useTemplateRef API 实现原理，从 getCurrentInstance 获取组件实例、Object.defineProperty 劫持 refs 对象到 Object.freeze 冻结优化，逐步实现自定义版本并解决多实例 bug。",
-    "tags": [
-      "vue3",
-      "useTemplateRef",
-      "ref",
-      "dom",
-      "source-code"
-    ],
+    "tags": ["vue3", "useTemplateRef", "ref", "dom", "source-code"],
     "authors": [
       {
         "author": "远方os",
@@ -2013,13 +1393,7 @@
   "practice/idea/vue/Vue2 VS Vue3": {
     "title": "Vue2 VS Vue3",
     "description": "对比 Vue2 与 Vue3 的响应式系统差异，涵盖 Vue2 的 Object.defineProperty 局限性、数组重写机制、$set/$remove 等补丁方案，以及 Vue3 的 Proxy 代理优势。",
-    "tags": [
-      "vue2",
-      "vue3",
-      "reactivity",
-      "proxy",
-      "defineProperty"
-    ],
+    "tags": ["vue2", "vue3", "reactivity", "proxy", "defineProperty"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2049,12 +1423,7 @@
   "practice/idea/vue/全局状态管理": {
     "title": "全局状态管理",
     "description": "通过闭包和 effectScope 从零实现轻量级全局状态管理，替代 Pinia/Vuex 等重型库，适用于小项目或对体积敏感的场景。",
-    "tags": [
-      "vue3",
-      "state-management",
-      "effectScope",
-      "composable"
-    ],
+    "tags": ["vue3", "state-management", "effectScope", "composable"],
     "authors": [
       {
         "author": "远方os",
@@ -2066,14 +1435,7 @@
   "practice/idea/vue/图片动态引入使用require": {
     "title": "Vue 图片动态引入使用 require",
     "description": "解析 Vue 项目中动态引入图片为何需要 require，对比静态资源与动态资源的编译差异，以及 Webpack 和 Vite 两种构建工具下的不同处理方式。",
-    "tags": [
-      "vue",
-      "require",
-      "webpack",
-      "vite",
-      "image",
-      "assets"
-    ],
+    "tags": ["vue", "require", "webpack", "vite", "image", "assets"],
     "authors": [
       {
         "author": "Silence",
@@ -2105,13 +1467,7 @@
   "practice/idea/vue/模板自动解包Ref": {
     "title": "模板自动解包 Ref",
     "description": "解析 Vue 模板自动解包 Ref 的底层实现，通过 proxyRefs 函数创建 Proxy 代理，拦截 get/set 操作，实现模板中无需 .value 即可访问 ref 值。",
-    "tags": [
-      "vue3",
-      "ref",
-      "proxy",
-      "template",
-      "reactivity"
-    ],
+    "tags": ["vue3", "ref", "proxy", "template", "reactivity"],
     "authors": [
       {
         "author": "远方os",
@@ -2123,13 +1479,7 @@
   "practice/idea/vue/父组件监听子组件生命周期": {
     "title": "父组件监听子组件生命周期",
     "description": "对比 Vue2 的 @hook 和 Vue3 的 @vue 事件监听子组件生命周期，包括普通 DOM 节点生命周期监听。",
-    "tags": [
-      "vue2",
-      "vue3",
-      "lifecycle",
-      "component",
-      "hook"
-    ],
+    "tags": ["vue2", "vue3", "lifecycle", "component", "hook"],
     "authors": [
       {
         "author": "远方os",
@@ -2141,13 +1491,7 @@
   "practice/idea/vue/组件内的模板复用": {
     "title": "Vue 组件内的模板复用",
     "description": "不封装子组件的情况下实现模板复用，通过 DefineTemplate 保存插槽内容、UseTemplate 渲染，支持传参和自定义命名。",
-    "tags": [
-      "vue",
-      "component",
-      "template",
-      "slot",
-      "reuse"
-    ],
+    "tags": ["vue", "component", "template", "slot", "reuse"],
     "authors": [
       {
         "author": "远方os",
@@ -2159,13 +1503,7 @@
   "practice/idea/vue/组件状态重置": {
     "title": "Vue 组件状态重置",
     "description": "封装 useResettableRef 和 useResettableReactive 工具函数，支持函数式/对象式传入默认值，自定义深拷贝策略，优雅重置组件状态。",
-    "tags": [
-      "vue",
-      "ref",
-      "reactive",
-      "reset",
-      "state-management"
-    ],
+    "tags": ["vue", "ref", "reactive", "reset", "state-management"],
     "authors": [
       {
         "author": "远方os",
@@ -2195,13 +1533,7 @@
   "read/vue/Vue.js设计与实现/权衡的艺术": {
     "title": "权衡的艺术",
     "description": "剖析框架设计中命令式与声明式、性能与可维护性的权衡，对比虚拟 DOM 与 innerHTML 的性能差异，分析运行时/编译时架构选择。",
-    "tags": [
-      "vue",
-      "virtual-dom",
-      "framework",
-      "architecture",
-      "performance"
-    ],
+    "tags": ["vue", "virtual-dom", "framework", "architecture", "performance"],
     "authors": [
       {
         "author": "霍春阳",
@@ -2213,13 +1545,7 @@
   "read/vue/Vue.js设计与实现/框架设计的核心要素": {
     "title": "框架设计的核心要素",
     "description": "讲解框架设计的核心要素：开发体验提升、代码体积控制、Tree-Shaking、构建产物输出、特性开关、错误处理及 TypeScript 类型支持。",
-    "tags": [
-      "vue",
-      "framework",
-      "tree-shaking",
-      "typescript",
-      "build"
-    ],
+    "tags": ["vue", "framework", "tree-shaking", "typescript", "build"],
     "authors": [
       {
         "author": "霍春阳",
@@ -2231,13 +1557,7 @@
   "read/vue/Vue.js设计与实现/响应系统的作用与实现": {
     "title": "响应系统的作用与实现",
     "description": "深入讲解 Vue.js 响应系统的核心原理：响应式数据与副作用函数、Proxy 代理、WeakMap 依赖收集、分支切换与 cleanup 清理机制。",
-    "tags": [
-      "vue",
-      "reactivity",
-      "proxy",
-      "weakmap",
-      "javascript"
-    ],
+    "tags": ["vue", "reactivity", "proxy", "weakmap", "javascript"],
     "authors": [
       {
         "author": "霍春阳",
@@ -2249,12 +1569,7 @@
   "concept/chart/canvas/图片压缩": {
     "title": "图片压缩",
     "description": "讲解前端使用 Canvas 实现图片压缩：通过 FileReader 读取图片、drawImage 绘制、toBlob 压缩导出，结合 file-saver 保存本地。",
-    "tags": [
-      "canvas",
-      "blob",
-      "image-compress",
-      "file-saver"
-    ],
+    "tags": ["canvas", "blob", "image-compress", "file-saver"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2265,12 +1580,7 @@
   "concept/chart/canvas/页面截图": {
     "title": "页面截图",
     "description": "介绍前端页面截图方案：Canvas 原生截图及 html2canvas 库的使用，处理 div、document.body 等 DOM 元素的截图需求。",
-    "tags": [
-      "canvas",
-      "screenshot",
-      "html2canvas",
-      "blob"
-    ],
+    "tags": ["canvas", "screenshot", "html2canvas", "blob"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2281,12 +1591,7 @@
   "concept/chart/canvas/视频提取画面帧": {
     "title": "视频提取画面帧",
     "description": "讲解通过 Canvas 提取视频画面帧：使用 URL.createObjectURL 加载视频，定格到指定帧，drawImage 绘制到 Canvas 后导出为 Blob。",
-    "tags": [
-      "canvas",
-      "video",
-      "blob",
-      "frame"
-    ],
+    "tags": ["canvas", "video", "blob", "frame"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2297,12 +1602,7 @@
   "concept/chart/canvas/滤镜": {
     "title": "滤镜",
     "description": "讲解使用 Canvas 的 getImageData、clearRect、putImageData 方法操作像素数据实现图片滤镜效果，通过修改 RGBA 通道值改变图片色调。",
-    "tags": [
-      "canvas",
-      "filter",
-      "getImageData",
-      "pixel"
-    ],
+    "tags": ["canvas", "filter", "getImageData", "pixel"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2313,12 +1613,7 @@
   "concept/chart/canvas/色彩提取": {
     "title": "色彩提取",
     "description": "介绍使用 ColorThief 库从图片中提取主要色彩调色板，实现鼠标悬浮图片时页面背景随图片主色调动态变化的效果。",
-    "tags": [
-      "canvas",
-      "color",
-      "colorthief",
-      "palette"
-    ],
+    "tags": ["canvas", "color", "colorthief", "palette"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2329,12 +1624,7 @@
   "concept/chart/canvas/根据背景图片改变主题色阴影": {
     "title": "根据背景图片改变主题色阴影",
     "description": "讲解利用 Canvas 读取图片像素数据计算平均 RGB 值，据此动态设置内阴影边框颜色，实现根据背景图主色调自动适配主题色阴影。",
-    "tags": [
-      "canvas",
-      "shadow",
-      "color",
-      "theme"
-    ],
+    "tags": ["canvas", "shadow", "color", "theme"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2345,12 +1635,7 @@
   "concept/chart/canvas/图片裁剪": {
     "title": "图片裁剪",
     "description": "讲解使用 Canvas 的 drawImage 方法实现图片裁剪功能，通过等比计算裁剪区域尺寸后绘制到指定画布区域。",
-    "tags": [
-      "canvas",
-      "image",
-      "crop",
-      "drawImage"
-    ],
+    "tags": ["canvas", "image", "crop", "drawImage"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2361,13 +1646,7 @@
   "concept/chart/canvas/文件签名与画板功能": {
     "title": "文件签名与画板功能",
     "description": "讲解使用 Canvas 实现在线签名与画板功能，涵盖签名绘制、橡皮擦、笔型号切换、画板拖拽、保存导出等完整交互流程。",
-    "tags": [
-      "canvas",
-      "signature",
-      "drawboard",
-      "drag",
-      "export"
-    ],
+    "tags": ["canvas", "signature", "drawboard", "drag", "export"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -2414,84 +1693,43 @@
   "concept/chart/echart/图表菜单项自定义": {
     "title": "图表菜单项自定义",
     "description": "讲解 ECharts 图例（legend）的自定义配置，包括图例圆圈样式、formatter 文字内容自定义、rich 富文本样式设置。",
-    "tags": [
-      "echart",
-      "legend",
-      "formatter",
-      "rich"
-    ],
+    "tags": ["echart", "legend", "formatter", "rich"],
     "authors": []
   },
   "concept/chart/echart/柱状图封装": {
     "title": "柱状图封装",
     "description": "讲解 ECharts 柱状图的公共组件封装方案，涵盖动态数据传入、柱体颜色配置、图例设置、Y 轴单位、鼠标悬停自定义等可配置参数。",
-    "tags": [
-      "echart",
-      "bar",
-      "chart",
-      "component",
-      "encapsulation"
-    ],
+    "tags": ["echart", "bar", "chart", "component", "encapsulation"],
     "authors": []
   },
   "concept/chart/echart/柱状图悬停文本自定义": {
     "title": "柱状图悬停文本自定义",
     "description": "讲解 ECharts 柱状图悬停文本的自定义配置，包括纵轴整数、轴线样式、轴文本格式化、柱体颜色宽度、tooltip 同组数据显示等。",
-    "tags": [
-      "echart",
-      "bar",
-      "tooltip",
-      "formatter",
-      "axis"
-    ],
+    "tags": ["echart", "bar", "tooltip", "formatter", "axis"],
     "authors": []
   },
   "concept/chart/echart/横向柱状图参数数量设置": {
     "title": "横向柱状图参数数量设置",
     "description": "讲解 ECharts 横向柱状图的实现，包括圆角渐变柱体样式、重叠多柱体渲染、鼠标悬停自定义、柱体上方数据显示等。",
-    "tags": [
-      "echart",
-      "bar",
-      "horizontal",
-      "gradient",
-      "label"
-    ],
+    "tags": ["echart", "bar", "horizontal", "gradient", "label"],
     "authors": []
   },
   "concept/chart/echart/饼图中部内容自定义，点击图例修改中间内容": {
     "title": "饼图中部内容自定义，点击图例修改中间内容",
     "description": "讲解 ECharts 饼图中间内容自定义（formatter + rich 富文本）以及通过 legendselectchanged 事件实现点击图例动态修改中间内容。",
-    "tags": [
-      "echart",
-      "pie",
-      "legend",
-      "formatter",
-      "rich"
-    ],
+    "tags": ["echart", "pie", "legend", "formatter", "rich"],
     "authors": []
   },
   "concept/chart/echart/饼图轮播，hover图例后修改中间内容": {
     "title": "饼图轮播，hover图例后修改中间内容",
     "description": "讲解 ECharts 饼图使用 highlight/downplay dispatchAction 实现轮播，以及通过 on('highlight') 事件实现 hover 图例后动态修改中间内容。",
-    "tags": [
-      "echart",
-      "pie",
-      "carousel",
-      "highlight",
-      "downplay",
-      "hover"
-    ],
+    "tags": ["echart", "pie", "carousel", "highlight", "downplay", "hover"],
     "authors": []
   },
   "concept/css/effect/-webkit-box-reflect实现倒影": {
     "title": "-webkit-box-reflect 实现倒影",
     "description": "讲解使用 CSS -webkit-box-reflect 属性实现元素倒影反射效果，包括方向、偏移、渐变蒙版等配置。",
-    "tags": [
-      "css",
-      "-webkit-box-reflect",
-      "reflection",
-      "gradient"
-    ],
+    "tags": ["css", "-webkit-box-reflect", "reflection", "gradient"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2502,13 +1740,7 @@
   "concept/css/effect/animation-delay实现文字连续光影特效": {
     "title": "animation-delay 实现文字连续光影特效",
     "description": "讲解使用 CSS animation 和 animation-delay 实现文字颜色与阴影的连续光影特效，配合 SCSS 循环生成逐字延迟动画。",
-    "tags": [
-      "css",
-      "animation",
-      "animation-delay",
-      "text-shadow",
-      "scss"
-    ],
+    "tags": ["css", "animation", "animation-delay", "text-shadow", "scss"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2519,13 +1751,7 @@
   "concept/css/effect/backdrop-filter实现背景滤镜": {
     "title": "backdrop-filter 实现背景滤镜",
     "description": "讲解 CSS backdrop-filter 属性的使用，包括磨砂玻璃（blur）和黑白滤镜（grayscale）等效果实现。",
-    "tags": [
-      "css",
-      "backdrop-filter",
-      "blur",
-      "grayscale",
-      "filter"
-    ],
+    "tags": ["css", "backdrop-filter", "blur", "grayscale", "filter"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2540,13 +1766,7 @@
   "concept/css/effect/border-image实现图片边框": {
     "title": "border-image 实现图片边框",
     "description": "讲解 CSS border-image 复合属性的使用，包括 border-image-source、border-image-slice、border-image-repeat 三个子属性及图片边框效果实现。",
-    "tags": [
-      "css",
-      "border-image",
-      "border",
-      "slice",
-      "repeat"
-    ],
+    "tags": ["css", "border-image", "border", "slice", "repeat"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2557,14 +1777,7 @@
   "concept/css/effect/clip-path实现裁剪": {
     "title": "clip-path 实现裁剪",
     "description": "讲解 CSS clip-path 属性的使用，包括 polygon、ellipse、inset 等裁剪形状，实现相框显示、眨眼效果、文字下落、水平位移等动画效果。",
-    "tags": [
-      "css",
-      "clip-path",
-      "polygon",
-      "ellipse",
-      "inset",
-      "animation"
-    ],
+    "tags": ["css", "clip-path", "polygon", "ellipse", "inset", "animation"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2575,26 +1788,13 @@
   "concept/css/effect/filter实现滤镜": {
     "title": "filter 实现滤镜",
     "description": "讲解 CSS filter 属性的使用，包括 drop-shadow、blur、hue-rotate、contrast、grayscale 等滤镜函数及效果实现。",
-    "tags": [
-      "css",
-      "filter",
-      "drop-shadow",
-      "blur",
-      "grayscale",
-      "contrast"
-    ],
+    "tags": ["css", "filter", "drop-shadow", "blur", "grayscale", "contrast"],
     "authors": []
   },
   "concept/css/effect/fit-content实现宽度适配内容": {
     "title": "fit-content 实现宽度适配内容",
     "description": "讲解 CSS width 属性中 fit-content、max-content、min-content 三种尺寸关键字的区别与使用场景，实现宽度适配内容的效果。",
-    "tags": [
-      "css",
-      "fit-content",
-      "max-content",
-      "min-content",
-      "width"
-    ],
+    "tags": ["css", "fit-content", "max-content", "min-content", "width"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2635,13 +1835,7 @@
   "concept/css/effect/mix-blend-mode实现文字适配背景": {
     "title": "mix-blend-mode 实现文字适配背景",
     "description": "讲解 CSS mix-blend-mode 混合模式属性的使用，通过 difference 差值模式实现文字颜色智能适配黑白背景的效果。",
-    "tags": [
-      "css",
-      "mix-blend-mode",
-      "difference",
-      "blend",
-      "text"
-    ],
+    "tags": ["css", "mix-blend-mode", "difference", "blend", "text"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2746,13 +1940,7 @@
   "concept/css/effect/vmin与vmax": {
     "title": "vmin 与 vmax",
     "description": "讲解 CSS 新单位 vmin 和 vmax，用于实现移动端全屏图片适配，自动取视口最短/最长边。",
-    "tags": [
-      "css",
-      "vmin",
-      "vmax",
-      "viewport",
-      "responsive"
-    ],
+    "tags": ["css", "vmin", "vmax", "viewport", "responsive"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2763,25 +1951,13 @@
   "concept/css/effect/文字立起效果": {
     "title": "mask 实现文字立起效果",
     "description": "讲解使用 mask 和 filter 实现文字立起阴影效果，通过伪元素 + transform + mask 渐变实现立体文字阴影。",
-    "tags": [
-      "css",
-      "mask",
-      "filter",
-      "pseudo-element",
-      "transform"
-    ],
+    "tags": ["css", "mask", "filter", "pseudo-element", "transform"],
     "authors": []
   },
   "concept/javascript/webapi/resize函数封装": {
     "title": "resize 函数封装",
     "description": "讲解 ResizeObserver API 封装自定义 resize 指令，实现监听 DOM 元素尺寸变化并执行回调。",
-    "tags": [
-      "javascript",
-      "ResizeObserver",
-      "resize",
-      "webapi",
-      "directive"
-    ],
+    "tags": ["javascript", "ResizeObserver", "resize", "webapi", "directive"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2792,13 +1968,7 @@
   "concept/javascript/webapi/地图数据展示": {
     "title": "地图数据展示",
     "description": "讲解使用 ECharts 实现地图数据可视化展示，包括地图边界数据加载、注册地图、配置可视区域与交互数据。",
-    "tags": [
-      "javascript",
-      "echarts",
-      "map",
-      "visualization",
-      "geojson"
-    ],
+    "tags": ["javascript", "echarts", "map", "visualization", "geojson"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2809,13 +1979,7 @@
   "concept/javascript/webapi/复制粘贴与内容设置": {
     "title": "复制粘贴与内容设置",
     "description": "讲解 Clipboard API 实现复制粘贴控制，包括禁止复制、写入自定义内容、追加来源信息、粘贴图片文件等场景。",
-    "tags": [
-      "javascript",
-      "clipboard",
-      "copy",
-      "paste",
-      "webapi"
-    ],
+    "tags": ["javascript", "clipboard", "copy", "paste", "webapi"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2826,13 +1990,7 @@
   "concept/javascript/webapi/数字转中文": {
     "title": "数字转中文",
     "description": "讲解 JavaScript 实现数字转中文的函数封装，包括四位分割、零的处理、万/亿单位添加等完整逻辑。",
-    "tags": [
-      "javascript",
-      "number",
-      "chinese",
-      "algorithm",
-      "conversion"
-    ],
+    "tags": ["javascript", "number", "chinese", "algorithm", "conversion"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2843,13 +2001,7 @@
   "concept/javascript/webapi/页面自动检测更新": {
     "title": "页面自动检测更新",
     "description": "讲解前端如何通过 fetch 获取首页 HTML 并对比 JS 文件指纹（hash），实现页面版本自动检测与更新提示。",
-    "tags": [
-      "javascript",
-      "webapi",
-      "fetch",
-      "version",
-      "hash"
-    ],
+    "tags": ["javascript", "webapi", "fetch", "version", "hash"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2860,13 +2012,7 @@
   "concept/javascript/webapi/网站访问用户文件夹": {
     "title": "网站访问用户文件夹",
     "description": "介绍 showDirectoryPicker API 的使用方法，实现网页端读取用户本地文件夹及文件内容的功能。",
-    "tags": [
-      "javascript",
-      "webapi",
-      "showDirectoryPicker",
-      "file",
-      "security"
-    ],
+    "tags": ["javascript", "webapi", "showDirectoryPicker", "file", "security"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2877,13 +2023,7 @@
   "concept/javascript/webapi/网络状态监控": {
     "title": "网络状态监控",
     "description": "讲解 Navigator.connection API 的使用，实现前端监控用户网络状态、延迟（rtt）和带宽（downlink）等数据。",
-    "tags": [
-      "javascript",
-      "webapi",
-      "navigator",
-      "network",
-      "monitor"
-    ],
+    "tags": ["javascript", "webapi", "navigator", "network", "monitor"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2911,12 +2051,7 @@
   "concept/css/expand/BEM": {
     "title": "BEM",
     "description": "介绍 CSS BEM 命名规范（Block、Element、Modifier），通过块-元素-标志语法提高样式可维护性，避免命名冲突。",
-    "tags": [
-      "css",
-      "BEM",
-      "naming",
-      "convention"
-    ],
+    "tags": ["css", "BEM", "naming", "convention"],
     "authors": [
       {
         "author": "西南_张家辉",
@@ -2931,13 +2066,7 @@
   "concept/css/expand/粘性定位": {
     "title": "粘性定位",
     "description": "讲解 CSS position sticky 粘性定位的底层概念，包括包含块、最近可滚动元素的关系，以及吸附、脱离的滚动行为。",
-    "tags": [
-      "css",
-      "sticky",
-      "position",
-      "scroll",
-      "containing-block"
-    ],
+    "tags": ["css", "sticky", "position", "scroll", "containing-block"],
     "authors": [
       {
         "author": "渡一教育",
@@ -2948,13 +2077,7 @@
   "concept/sharp/vite/TS和CSS相关问题": {
     "title": "TS CSS 相关问题",
     "description": "讲解 Vite 项目中 TypeScript 和 CSS 的配置与使用，包括 TS 引入、CSS 模块化、scoped 样式等。",
-    "tags": [
-      "vite",
-      "typescript",
-      "css",
-      "scoped",
-      "module"
-    ],
+    "tags": ["vite", "typescript", "css", "scoped", "module"],
     "authors": [
       {
         "author": "小猿_Eric",
@@ -2965,13 +2088,7 @@
   "concept/sharp/vite/Vite的SPA模式": {
     "title": "Vite 的 SPA 模式",
     "description": "对比 Vite 创建的项目与传统构建工具（Vue Cli）的差异，包括入口文件、SPA 模式、多页面应用配置等。",
-    "tags": [
-      "vite",
-      "spa",
-      "vue",
-      "react",
-      "project"
-    ],
+    "tags": ["vite", "spa", "vue", "react", "project"],
     "authors": [
       {
         "author": "小猿_Eric",
@@ -2982,12 +2099,7 @@
   "concept/sharp/gsap/基础": {
     "title": "GSAP",
     "description": "介绍 GSAP 动画库的基础使用，包括引入方式、to/from/fromTo 方法、set 方法等核心 API。",
-    "tags": [
-      "gsap",
-      "animation",
-      "javascript",
-      "library"
-    ],
+    "tags": ["gsap", "animation", "javascript", "library"],
     "authors": [
       {
         "author": "MiuMiu8802",
@@ -2998,12 +2110,7 @@
   "concept/sharp/gsap/时间轴": {
     "title": "GSAP 时间轴",
     "description": "讲解 GSAP Timeline 时间轴的使用，包括动画编排、第三个参数控制执行时机、标签管理等。",
-    "tags": [
-      "gsap",
-      "timeline",
-      "animation",
-      "javascript"
-    ],
+    "tags": ["gsap", "timeline", "animation", "javascript"],
     "authors": [
       {
         "author": "MiuMiu8802",
@@ -3014,13 +2121,7 @@
   "concept/sharp/gsap/动画参数": {
     "title": "GSAP 动画参数",
     "description": "详细介绍 GSAP 动画参数，包括 repeat、yoyo、ease 缓动函数、stagger 交错动画等高级配置。",
-    "tags": [
-      "gsap",
-      "animation",
-      "easing",
-      "stagger",
-      "javascript"
-    ],
+    "tags": ["gsap", "animation", "easing", "stagger", "javascript"],
     "authors": [
       {
         "author": "MiuMiu8802",
@@ -3031,36 +2132,19 @@
   "concept/javascript/knowledge/Map": {
     "title": "Map",
     "description": "讲解 JavaScript Map 数据结构的使用，包括声明定义、增删改查、遍历、数组转换、DOM 节点作为键等操作。",
-    "tags": [
-      "javascript",
-      "Map",
-      "data-structure",
-      "key-value"
-    ],
+    "tags": ["javascript", "Map", "data-structure", "key-value"],
     "authors": []
   },
   "concept/javascript/knowledge/Set": {
     "title": "Set",
     "description": "讲解 JavaScript Set 数据结构，用于存储唯一值，包括基本使用、增删改查、数组转换、去重、遍历、交集等操作。",
-    "tags": [
-      "javascript",
-      "Set",
-      "data-structure",
-      "unique",
-      "collection"
-    ],
+    "tags": ["javascript", "Set", "data-structure", "unique", "collection"],
     "authors": []
   },
   "concept/javascript/knowledge/Symbol": {
     "title": "Symbol",
     "description": "讲解 JavaScript Symbol 类型，用于防止属性名冲突，包括唯一性、描述参数、Symbol.for/keyFor、对象属性保护与遍历。",
-    "tags": [
-      "javascript",
-      "Symbol",
-      "unique",
-      "metadata",
-      "property"
-    ],
+    "tags": ["javascript", "Symbol", "unique", "metadata", "property"],
     "authors": []
   },
   "concept/javascript/knowledge/任务管理与Promise核心": {
@@ -3079,14 +2163,7 @@
   "concept/javascript/knowledge/作用域与闭包": {
     "title": "作用域与闭包",
     "description": "讲解 JavaScript 作用域（全局、局部、块级）与闭包概念，包括变量查找规则、let/const 块级作用域、闭包在回调与动画中的应用。",
-    "tags": [
-      "javascript",
-      "scope",
-      "closure",
-      "let",
-      "const",
-      "var"
-    ],
+    "tags": ["javascript", "scope", "closure", "let", "const", "var"],
     "authors": []
   },
   "concept/javascript/knowledge/原型与原型链": {
@@ -3131,72 +2208,37 @@
   "concept/javascript/knowledge/数组": {
     "title": "数组",
     "description": "讲解 JavaScript 数组基础，包括创建数组、Array.of、类型检测、类型转换、展开语法、函数参数和节点转换等操作。",
-    "tags": [
-      "javascript",
-      "array",
-      "spread",
-      "Array.from",
-      "Array.of"
-    ],
+    "tags": ["javascript", "array", "spread", "Array.from", "Array.of"],
     "authors": []
   },
   "concept/javascript/knowledge/类": {
     "title": "类",
     "description": "讲解 JavaScript 类（class）语法，包括声明定义、构造函数、原理分析、属性定义、严格模式、静态属性和方法。",
-    "tags": [
-      "javascript",
-      "class",
-      "constructor",
-      "static",
-      "OOP"
-    ],
+    "tags": ["javascript", "class", "constructor", "static", "OOP"],
     "authors": []
   },
   "concept/javascript/knowledge/运算符与流程控制": {
     "title": "运算符与流程控制",
     "description": "讲解 JavaScript 运算符与流程控制，包括算术运算符、复合运算符、一元运算符、比较运算符、逻辑运算符及短路运算。",
-    "tags": [
-      "javascript",
-      "operator",
-      "arithmetic",
-      "logical",
-      "comparison"
-    ],
+    "tags": ["javascript", "operator", "arithmetic", "logical", "comparison"],
     "authors": []
   },
   "concept/module/git/根据 ChangeId 合并部分提交": {
     "title": "根据 ChangeId 合并部分提交",
     "description": "讲解 Git 中通过 ChangeId 挑选特定提交合并到其他分支的方法，解决多人协作中只合并部分提交的需求。",
-    "tags": [
-      "git",
-      "changeid",
-      "cherry-pick",
-      "merge",
-      "branch"
-    ],
+    "tags": ["git", "changeid", "cherry-pick", "merge", "branch"],
     "authors": []
   },
   "concept/module/git/多人合作项目变基处理": {
     "title": "多人合作项目变基处理",
     "description": "讲解多人合作开发中 Git rebase 变基的使用场景与操作步骤，保持分支与主分支同步。",
-    "tags": [
-      "git",
-      "rebase",
-      "merge",
-      "branch",
-      "collaboration"
-    ],
+    "tags": ["git", "rebase", "merge", "branch", "collaboration"],
     "authors": []
   },
   "concept/module/git/大小写规则检测": {
     "title": "大小写规则检测",
     "description": "讲解 Git 默认忽略文件名大小写导致的问题，以及配置 core.ignorecase 避免大小写相关错误。",
-    "tags": [
-      "git",
-      "case-sensitive",
-      "filename",
-      "configuration"
-    ],
+    "tags": ["git", "case-sensitive", "filename", "configuration"],
     "authors": [
       {
         "author": "渡一教育",
@@ -3207,13 +2249,7 @@
   "concept/module/git/工作中项目git如何管理，冲突如何解决": {
     "title": "工作中项目 git 如何管理，冲突如何解决",
     "description": "讲解公司项目中 Git 仓库管理方式、代码 push 失败的原因分析以及冲突解决方案。",
-    "tags": [
-      "git",
-      "conflict",
-      "push",
-      "merge",
-      "workflow"
-    ],
+    "tags": ["git", "conflict", "push", "merge", "workflow"],
     "authors": [
       {
         "author": "三十的前端课",
@@ -3224,12 +2260,7 @@
   "concept/module/browser/浏览器长截图": {
     "title": "浏览器长截图小技巧",
     "description": "介绍浏览器自带截图功能实现长截图的方法，无需安装额外插件。",
-    "tags": [
-      "browser",
-      "screenshot",
-      "devtools",
-      "tool"
-    ],
+    "tags": ["browser", "screenshot", "devtools", "tool"],
     "authors": [
       {
         "author": "远方os",
@@ -3240,13 +2271,7 @@
   "concept/module/browser/浏览器渲染原理": {
     "title": "浏览器渲染原理",
     "description": "讲解浏览器渲染页面的完整流程，包括 HTML 解析、CSS 计算、布局、绘制、合成等关键步骤。",
-    "tags": [
-      "browser",
-      "render",
-      "html",
-      "css",
-      "layout"
-    ],
+    "tags": ["browser", "render", "html", "css", "layout"],
     "authors": [
       {
         "author": "渡一教育",
@@ -3257,1678 +2282,895 @@
   "concept/vue/vue2/基本概念与Vue指令": {
     "title": "Vue",
     "description": "讲解 Vue 基本概念、渐进式框架特点，以及 v-bind、v-model、v-on 等核心指令的使用方法。",
-    "tags": [
-      "vue",
-      "directive",
-      "javascript",
-      "framework"
-    ],
+    "tags": ["vue", "directive", "javascript", "framework"],
     "authors": []
   },
   "concept/vue/vue2/核心源码及设计思想": {
     "title": "Vue2核心源码及设计思想",
     "description": "使用 Rollup 搭建 Vue2 开发环境，讲解 Vue2 核心源码及设计思想。",
-    "tags": [
-      "vue2",
-      "source-code",
-      "rollup",
-      "design-pattern"
-    ],
+    "tags": ["vue2", "source-code", "rollup", "design-pattern"],
     "authors": []
   },
   "concept/vue/vue2/手写Router及Vuex": {
     "title": "从零手写 VueRouter 及 Vuex",
     "description": "手写实现 Vue Router 和 Vuex 的核心功能，深入理解路由和状态管理原理。",
-    "tags": [
-      "vue2",
-      "router",
-      "vuex",
-      "state-management"
-    ],
+    "tags": ["vue2", "router", "vuex", "state-management"],
     "authors": []
   },
   "concept/vue/vue2/动态绑定": {
     "title": "Vue",
     "description": "讲解 Vue2 中动态绑定 class、style 等属性的方法，以及对象和数组语法的使用。",
-    "tags": [
-      "vue2",
-      "binding",
-      "class",
-      "style"
-    ],
+    "tags": ["vue2", "binding", "class", "style"],
     "authors": []
   },
   "concept/vue/vue2/动态组件": {
     "title": "Vue 动态组件与插槽",
     "description": "讲解 Vue2 动态组件的使用，包括 component 标签、keep-alive 缓存等。",
-    "tags": [
-      "vue2",
-      "dynamic-component",
-      "keep-alive"
-    ],
+    "tags": ["vue2", "dynamic-component", "keep-alive"],
     "authors": []
   },
   "concept/vue/vue2/组件": {
     "title": "Vue",
     "description": "讲解 Vue2 组件化开发，包括组件注册、props、事件、插槽等核心概念。",
-    "tags": [
-      "vue2",
-      "component",
-      "props",
-      "events",
-      "slot"
-    ],
+    "tags": ["vue2", "component", "props", "events", "slot"],
     "authors": []
   },
   "concept/vue/vue2/阅读框架源码方法": {
     "title": "阅读框架源码方法",
     "description": "介绍阅读 Vue2 框架源码的方法和技巧，帮助理解框架底层实现。",
-    "tags": [
-      "vue2",
-      "source-code",
-      "reading"
-    ],
+    "tags": ["vue2", "source-code", "reading"],
     "authors": []
   },
   "concept/vue/vue3/3.5增加的特性": {
     "title": "Vue3.5特性",
     "description": "介绍 Vue3.5 新增特性，包括 defineProps 更好的 TypeScript 提示、响应式 Props 解构等。",
-    "tags": [
-      "vue3",
-      "typescript",
-      "new-features"
-    ],
+    "tags": ["vue3", "typescript", "new-features"],
     "authors": []
   },
   "concept/vue/vue3/项目初始化": {
     "title": "项目初始化",
     "description": "讲解 Vue3 项目初始化，包括 CDN、脚手架、ES 模块三种创建方式，以及样式、修饰符等配置。",
-    "tags": [
-      "vue3",
-      "project-setup",
-      "vite",
-      "cdn"
-    ],
+    "tags": ["vue3", "project-setup", "vite", "cdn"],
     "authors": []
   },
   "concept/vue/vue3/内置组件": {
     "title": "内置组件",
     "description": "讲解 Vue3 内置组件 Teleport、KeepAlive 的使用方法和应用场景。",
-    "tags": [
-      "vue3",
-      "teleport",
-      "keepalive",
-      "built-in-components"
-    ],
+    "tags": ["vue3", "teleport", "keepalive", "built-in-components"],
     "authors": []
   },
   "concept/vue/vue3/组件": {
     "title": "组件",
     "description": "讲解 Vue3 组件通讯、透传 Attributes、模板 ref、动态组件、依赖注入、异步组件等核心机制。",
-    "tags": [
-      "vue3",
-      "component",
-      "props",
-      "provide-inject",
-      "async-component"
-    ],
+    "tags": ["vue3", "component", "props", "provide-inject", "async-component"],
     "authors": []
   },
   "concept/vue/vue3/插槽": {
     "title": "插槽",
     "description": "讲解 Vue3 插槽的使用，包括默认插槽、具名插槽、作用域插槽等。",
-    "tags": [
-      "vue3",
-      "slot",
-      "named-slot",
-      "scoped-slot"
-    ],
+    "tags": ["vue3", "slot", "named-slot", "scoped-slot"],
     "authors": []
   },
   "concept/vue/vue3/指令": {
     "title": "Vue3指令",
     "description": "讲解 Vue3 自定义指令的创建和使用方法。",
-    "tags": [
-      "vue3",
-      "directive",
-      "custom-directive"
-    ],
+    "tags": ["vue3", "directive", "custom-directive"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-项目搭建": {
     "title": "项目搭建",
     "description": "Vue3 源码学习系列，搭建源码调试环境，包括初始化、依赖下载、esbuild 配置。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "esbuild",
-      "monorepo"
-    ],
+    "tags": ["vue3", "source-code", "esbuild", "monorepo"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-认识渲染器": {
     "title": "认识渲染器",
     "description": "Vue3 源码学习系列，讲解渲染器的基本概念和 createRenderer 的实现。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "renderer",
-      "createRenderer"
-    ],
+    "tags": ["vue3", "source-code", "renderer", "createRenderer"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-数组响应式": {
     "title": "数组的响应式",
     "description": "Vue3 源码学习系列，讲解数组响应式处理，包括长度修改、隐式更新 length 等场景。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "reactive",
-      "array"
-    ],
+    "tags": ["vue3", "source-code", "reactive", "array"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-打包配置": {
     "title": "打包配置",
     "description": "Vue3 源码学习系列，讲解打包配置，包括命令参数获取、入口地址、输出结果、iife 格式。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "build",
-      "rollup"
-    ],
+    "tags": ["vue3", "source-code", "build", "rollup"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Watch实现": {
     "title": "watch",
     "description": "Vue3 源码学习系列，讲解 watch 的实现原理，包括依赖收集和回调触发机制。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "watch",
-      "reactive"
-    ],
+    "tags": ["vue3", "source-code", "watch", "reactive"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Ref基础实现": {
     "title": "响应式 Reactivity 基础实现",
     "description": "Vue3 源码学习系列，讲解 ref 的基础实现原理，包括 getter/setter 和依赖追踪。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "ref",
-      "reactive"
-    ],
+    "tags": ["vue3", "source-code", "ref", "reactive"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Computed实现": {
     "title": "Computed 计算属性 实现",
     "description": "Vue3 源码学习系列，讲解 computed 的实现原理，包括缓存机制和依赖追踪。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "computed",
-      "cache"
-    ],
+    "tags": ["vue3", "source-code", "computed", "cache"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Computed优化": {
     "title": "Computed 计算属性 缓存",
     "description": "Vue3 源码学习系列，讲解 computed 的优化实现，包括脏检查、调度器等优化策略。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "computed",
-      "optimization"
-    ],
+    "tags": ["vue3", "source-code", "computed", "optimization"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-toRef、unRef、proxyRef": {
     "title": "toRef、toRefs、unRef、proxyRefs",
     "description": "Vue3 源码学习系列，讲解 toRef、unRef、proxyRef 的实现原理和使用场景。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "ref",
-      "toRef",
-      "proxyRef"
-    ],
+    "tags": ["vue3", "source-code", "ref", "toRef", "proxyRef"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-patchProp": {
     "title": "patchProp",
     "description": "Vue3 源码学习系列，讲解 patchProp 的实现，包括 class、style、事件等属性的处理。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "patchProp",
-      "dom"
-    ],
+    "tags": ["vue3", "source-code", "patchProp", "dom"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-h和createVNode的实现": {
     "title": "h和createVNode的实现",
     "description": "Vue3 源码学习系列，讲解 h 函数和 createVNode 的实现原理，了解虚拟 DOM 的创建过程。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "vnode",
-      "h",
-      "createVNode"
-    ],
+    "tags": ["vue3", "source-code", "vnode", "h", "createVNode"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Ref进阶优化": {
     "title": "响应式 Reactivity 进阶优化",
     "description": "Vue3 源码学习系列，讲解 ref 的进阶优化实现，包括性能优化和边界处理。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "ref",
-      "optimization"
-    ],
+    "tags": ["vue3", "source-code", "ref", "optimization"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Reactive实现": {
     "title": "Reactive 实现",
     "description": "Vue3 源码学习系列，讲解 reactive 的实现原理，包括 Proxy 拦截和依赖收集。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "reactive",
-      "proxy"
-    ],
+    "tags": ["vue3", "source-code", "reactive", "proxy"],
     "authors": []
   },
   "concept/vue/vue3/源码学习-Monorepo管理": {
     "title": "Monorepo",
     "description": "Vue3 源码学习系列，讲解 Vue3 的 Monorepo 项目管理方式，包括包结构和依赖关系。",
-    "tags": [
-      "vue3",
-      "source-code",
-      "monorepo",
-      "package"
-    ],
+    "tags": ["vue3", "source-code", "monorepo", "package"],
     "authors": []
   },
   "concept/react/脚手架项目创建": {
     "title": "React",
     "description": "讲解使用 create-react-app 脚手架创建 React 项目的方法和目录结构。",
-    "tags": [
-      "react",
-      "create-react-app",
-      "project-setup"
-    ],
+    "tags": ["react", "create-react-app", "project-setup"],
     "authors": []
   },
   "concept/react/无脚手架项目创建": {
     "title": "React",
     "description": "讲解不依赖脚手架手动创建 React 项目的方法，包括 Webpack 配置和 Babel 设置。",
-    "tags": [
-      "react",
-      "webpack",
-      "babel",
-      "project-setup"
-    ],
+    "tags": ["react", "webpack", "babel", "project-setup"],
     "authors": []
   },
   "concept/react/拓展": {
     "title": "setState、Hooks 与组件通信进阶",
     "description": "讲解 React 拓展知识，包括 Hooks 进阶、Context 高级用法、性能优化等。",
-    "tags": [
-      "react",
-      "hooks",
-      "context",
-      "optimization"
-    ],
+    "tags": ["react", "hooks", "context", "optimization"],
     "authors": []
   },
   "concept/react/Redux": {
     "title": "Redux",
     "description": "讲解 Redux 状态管理库的使用，包括 store、reducer、action、dispatch 等核心概念。",
-    "tags": [
-      "react",
-      "redux",
-      "state-management",
-      "store"
-    ],
+    "tags": ["react", "redux", "state-management", "store"],
     "authors": []
   },
   "concept/react/ReactRouter6": {
     "title": "React Router 6",
     "description": "讲解 React Router 6 的使用方法，包括路由配置、嵌套路由、路由参数、导航守卫等。",
-    "tags": [
-      "react",
-      "router",
-      "react-router",
-      "navigation"
-    ],
+    "tags": ["react", "router", "react-router", "navigation"],
     "authors": []
   },
   "concept/react/ReactRouter5": {
     "title": "React 路由",
     "description": "讲解 React Router 5 的使用方法，并与 React Router 6 进行对比。",
-    "tags": [
-      "react",
-      "router",
-      "react-router",
-      "navigation"
-    ],
+    "tags": ["react", "router", "react-router", "navigation"],
     "authors": []
   },
   "concept/react/Diff算法": {
     "title": "Diff 算法",
     "description": "讲解 React 的 Diff 算法原理，包括 tree diff、component diff、element diff 三个策略。",
-    "tags": [
-      "react",
-      "diff",
-      "virtual-dom",
-      "algorithm"
-    ],
+    "tags": ["react", "diff", "virtual-dom", "algorithm"],
     "authors": []
   },
   "concept/sharp/typescript/环境配置": {
     "title": "TypeScript",
     "description": "讲解 TypeScript 开发环境配置，包括 tsconfig.json 配置项说明和编译选项。",
-    "tags": [
-      "typescript",
-      "environment",
-      "tsconfig",
-      "compiler"
-    ],
+    "tags": ["typescript", "environment", "tsconfig", "compiler"],
     "authors": []
   },
   "concept/sharp/typescript/类型": {
     "title": "类型声明",
     "description": "讲解 TypeScript 基础类型系统，包括原始类型、数组、元组、枚举、any、unknown、void 等。",
-    "tags": [
-      "typescript",
-      "types",
-      "enum",
-      "tuple",
-      "array"
-    ],
+    "tags": ["typescript", "types", "enum", "tuple", "array"],
     "authors": []
   },
   "concept/sharp/typescript/类与接口": {
     "title": "类",
     "description": "讲解 TypeScript 中类与接口的使用，包括继承、抽象类、接口实现、implements 等。",
-    "tags": [
-      "typescript",
-      "class",
-      "interface",
-      "abstract",
-      "implements"
-    ],
+    "tags": ["typescript", "class", "interface", "abstract", "implements"],
     "authors": []
   },
   "concept/sharp/typescript/泛型": {
     "title": "泛型 Generics",
     "description": "讲解 TypeScript 泛型的使用，包括泛型函数、泛型接口、泛型约束等。",
-    "tags": [
-      "typescript",
-      "generics",
-      "constraint",
-      "interface"
-    ],
+    "tags": ["typescript", "generics", "constraint", "interface"],
     "authors": []
   },
   "concept/sharp/typescript/断言与枚举": {
     "title": "Enums 枚举",
     "description": "讲解 TypeScript 类型断言和枚举的使用，包括 as 断言、const 枚举、反向映射等。",
-    "tags": [
-      "typescript",
-      "assertion",
-      "enum",
-      "const"
-    ],
+    "tags": ["typescript", "assertion", "enum", "const"],
     "authors": []
   },
   "concept/sharp/typescript/装饰器": {
     "title": "装饰器",
     "description": "讲解 TypeScript 装饰器的使用，包括类装饰器、方法装饰器、属性装饰器、参数装饰器。",
-    "tags": [
-      "typescript",
-      "decorator",
-      "class",
-      "method",
-      "property"
-    ],
+    "tags": ["typescript", "decorator", "class", "method", "property"],
     "authors": []
   },
   "concept/sharp/node/node": {
     "title": "Node",
     "description": "讲解 Node.js 基本概念，包括模块系统、全局对象、事件循环等核心知识。",
-    "tags": [
-      "nodejs",
-      "module",
-      "global",
-      "event-loop"
-    ],
+    "tags": ["nodejs", "module", "global", "event-loop"],
     "authors": []
   },
   "concept/sharp/node/模块化": {
     "title": "模块化",
     "description": "讲解 Node.js 模块化机制，包括 CommonJS、ES Module、模块导出与导入等。",
-    "tags": [
-      "nodejs",
-      "module",
-      "commonjs",
-      "esmodule"
-    ],
+    "tags": ["nodejs", "module", "commonjs", "esmodule"],
     "authors": []
   },
   "concept/sharp/node/path": {
     "title": "path",
     "description": "讲解 Node.js path 模块的使用，包括路径拼接、解析、格式化等常用方法。",
-    "tags": [
-      "nodejs",
-      "path",
-      "module",
-      "filesystem"
-    ],
+    "tags": ["nodejs", "path", "module", "filesystem"],
     "authors": []
   },
   "concept/sharp/node/http": {
     "title": "http",
     "description": "讲解 Node.js http 模块的使用，包括创建服务器、处理请求与响应等。",
-    "tags": [
-      "nodejs",
-      "http",
-      "server",
-      "request",
-      "response"
-    ],
+    "tags": ["nodejs", "http", "server", "request", "response"],
     "authors": []
   },
   "concept/sharp/node/fs": {
     "title": "fs",
     "description": "讲解 Node.js fs 文件系统模块的使用，包括文件读写、目录操作、流操作等。",
-    "tags": [
-      "nodejs",
-      "fs",
-      "filesystem",
-      "stream"
-    ],
+    "tags": ["nodejs", "fs", "filesystem", "stream"],
     "authors": []
   },
   "concept/sharp/node/express": {
     "title": "Express",
     "description": "讲解 Express 框架的使用，包括路由、中间件、模板引擎等核心功能。",
-    "tags": [
-      "nodejs",
-      "express",
-      "middleware",
-      "router"
-    ],
+    "tags": ["nodejs", "express", "middleware", "router"],
     "authors": []
   },
   "concept/module/reg/正则表达式": {
     "title": "基础知识",
     "description": "讲解正则表达式的基础知识，包括创建方式、修饰符、边界符、量词、范围符等。",
-    "tags": [
-      "regex",
-      "pattern",
-      "javascript",
-      "string"
-    ],
+    "tags": ["regex", "pattern", "javascript", "string"],
     "authors": []
   },
   "concept/module/reg/元子字符": {
     "title": "元子字符",
     "description": "讲解正则表达式中元字符的使用，包括 \\d、\\w、\\s 等预定义字符类。",
-    "tags": [
-      "regex",
-      "metacharacter",
-      "pattern",
-      "javascript"
-    ],
+    "tags": ["regex", "metacharacter", "pattern", "javascript"],
     "authors": []
   },
   "concept/module/reg/原子": {
     "title": "原子",
     "description": "讲解正则表达式中原子和原子组的概念与使用。",
-    "tags": [
-      "regex",
-      "atom",
-      "group",
-      "pattern"
-    ],
+    "tags": ["regex", "atom", "group", "pattern"],
     "authors": []
   },
   "concept/module/reg/模式修饰": {
     "title": "模式修饰",
     "description": "讲解正则表达式模式修饰符的使用，包括 g、i、m、s、u 等修饰符的作用。",
-    "tags": [
-      "regex",
-      "modifier",
-      "flag",
-      "global",
-      "pattern"
-    ],
+    "tags": ["regex", "modifier", "flag", "global", "pattern"],
     "authors": []
   },
   "concept/module/reg/方法": {
     "title": "方法",
     "description": "讲解正则表达式相关方法，包括 test、exec、match、replace、search、split 等。",
-    "tags": [
-      "regex",
-      "method",
-      "test",
-      "exec",
-      "match"
-    ],
+    "tags": ["regex", "method", "test", "exec", "match"],
     "authors": []
   },
   "concept/module/reg/匹配": {
     "title": "匹配",
     "description": "讲解正则表达式匹配规则，包括字符匹配、位置匹配、分组匹配等。",
-    "tags": [
-      "regex",
-      "match",
-      "pattern",
-      "group"
-    ],
+    "tags": ["regex", "match", "pattern", "group"],
     "authors": []
   },
   "concept/module/reg/正则中的lastIndex": {
     "title": "正则中的lastIndex",
     "description": "讲解正则表达式 lastIndex 属性的作用，以及全局匹配下的索引变化机制。",
-    "tags": [
-      "regex",
-      "lastIndex",
-      "global",
-      "exec"
-    ],
+    "tags": ["regex", "lastIndex", "global", "exec"],
     "authors": []
   },
   "concept/module/reg/运用前瞻实现密码强度检测": {
     "title": "运用前瞻实现密码强度检测",
     "description": "讲解正则表达式前瞻断言的使用，实现密码强度检测的实战案例。",
-    "tags": [
-      "regex",
-      "lookahead",
-      "password",
-      "validation"
-    ],
+    "tags": ["regex", "lookahead", "password", "validation"],
     "authors": []
   },
   "concept/module/network/网络分层模型": {
     "title": "网络分层模型",
     "description": "讲解网络分层模型，包括 OSI 七层模型和 TCP/IP 四层模型的结构与各层功能。",
-    "tags": [
-      "network",
-      "osi",
-      "tcp",
-      "ip",
-      "model"
-    ],
+    "tags": ["network", "osi", "tcp", "ip", "model"],
     "authors": []
   },
   "concept/module/network/应用协议": {
     "title": "应用协议",
     "description": "讲解应用层网络协议，包括 HTTP、HTTPS、WebSocket、DNS 等协议的原理与特点。",
-    "tags": [
-      "network",
-      "http",
-      "https",
-      "websocket",
-      "dns"
-    ],
+    "tags": ["network", "http", "https", "websocket", "dns"],
     "authors": []
   },
   "concept/module/network/跨域问题及解决方案": {
     "title": "跨域问题及解决方案",
     "description": "讲解跨域问题的产生原因及解决方案，包括 CORS、JSONP、代理、postMessage 等。",
-    "tags": [
-      "network",
-      "cors",
-      "jsonp",
-      "proxy",
-      "cross-origin"
-    ],
+    "tags": ["network", "cors", "jsonp", "proxy", "cross-origin"],
     "authors": []
   },
   "concept/module/network/浏览器通信能力": {
     "title": "浏览器通信能力",
     "description": "讲解浏览器通信能力，包括浏览器用户代理、AJAX、XHR 与 Fetch 的使用方法，对比两者的区别和适用场景。",
-    "tags": [
-      "network",
-      "xhr",
-      "fetch",
-      "ajax",
-      "api",
-      "browser"
-    ],
+    "tags": ["network", "xhr", "fetch", "ajax", "api", "browser"],
     "authors": []
   },
   "concept/module/miniProgram/两个线程": {
     "title": "小程序两个线程",
     "description": "讲解微信小程序的双线程架构设计，包括渲染线程和逻辑线程的分离与通信机制。",
-    "tags": [
-      "miniprogram",
-      "thread",
-      "architecture",
-      "wechat"
-    ],
+    "tags": ["miniprogram", "thread", "architecture", "wechat"],
     "authors": []
   },
   "work/百度/图业融合/项目优化": {
     "title": "项目优化",
     "description": "讲解百度图业融合项目的性能优化方案，包括点聚合、视口裁剪、数据抽稀、接口缓存、动画效果等。",
-    "tags": [
-      "baidu",
-      "map",
-      "optimization",
-      "performance",
-      "vue"
-    ],
+    "tags": ["baidu", "map", "optimization", "performance", "vue"],
     "authors": []
   },
   "work/百度/图业融合/项目规范": {
     "title": "项目规范",
     "description": "讲解百度图业融合项目的多人合作开发规范，包括文件夹结构、代码风格约定等。",
-    "tags": [
-      "baidu",
-      "collaboration",
-      "code-style",
-      "project"
-    ],
+    "tags": ["baidu", "collaboration", "code-style", "project"],
     "authors": []
   },
   "work/百度/图业融合/MapVThree地图组件": {
     "title": "MapVThree 地图组件",
     "description": "讲解 MapVThree 地图组件的封装，包括点、线、模型、视野漫游动画的封装策略和使用方法。",
-    "tags": [
-      "baidu",
-      "map",
-      "MapVThree",
-      "threejs",
-      "component"
-    ],
+    "tags": ["baidu", "map", "MapVThree", "threejs", "component"],
     "authors": []
   },
   "work/百度/佛开/平台端/3D路由跳转": {
     "title": "3D 路由跳转",
     "description": "讲解百度佛开项目平台端 3D 路由跳转动画的实现原理和完整代码。",
-    "tags": [
-      "baidu",
-      "3d",
-      "router",
-      "animation",
-      "vue"
-    ],
+    "tags": ["baidu", "3d", "router", "animation", "vue"],
     "authors": []
   },
   "work/百度/佛开/平台端/子组件动态挂载": {
     "title": "子组件动态挂载",
     "description": "讲解百度佛开项目平台端子组件动态挂载方案，包括批量导入、字典驱动、逐个挂载动画等。",
-    "tags": [
-      "baidu",
-      "dynamic-component",
-      "vue",
-      "animation"
-    ],
+    "tags": ["baidu", "dynamic-component", "vue", "animation"],
     "authors": []
   },
   "work/百度/佛开/LED大屏/大屏自定义样式": {
     "title": "大屏自定义样式",
     "description": "讲解百度佛开 LED 大屏的自定义样式配置，包括样式 ID 和 JSON 文件两种配置方式。",
-    "tags": [
-      "baidu",
-      "led",
-      "style",
-      "custom",
-      "map"
-    ],
+    "tags": ["baidu", "led", "style", "custom", "map"],
     "authors": []
   },
   "work/百度/佛开/LED大屏/项目大屏打包": {
     "title": "项目大屏打包",
     "description": "讲解百度佛开 LED 大屏项目的打包配置，包括环境变量、Vite 配置、基础路径等。",
-    "tags": [
-      "baidu",
-      "build",
-      "vite",
-      "env",
-      "deploy"
-    ],
+    "tags": ["baidu", "build", "vite", "env", "deploy"],
     "authors": []
   },
   "work/百度/佛开/LED大屏/大屏覆盖物": {
     "title": "大屏覆盖物",
     "description": "讲解百度佛开 LED 大屏的覆盖物实现，包括折线、文本标注、自定义 HTML 图层等。",
-    "tags": [
-      "baidu",
-      "led",
-      "overlay",
-      "map",
-      "baidu-map"
-    ],
+    "tags": ["baidu", "led", "overlay", "map", "baidu-map"],
     "authors": []
   },
   "work/灵思/音果云音/APP/支付": {
     "title": "支付",
     "description": "讲解音果云音项目中微信支付和支付宝支付的集成实现，包括 manifest.json 配置和注意事项。",
-    "tags": [
-      "lingsi",
-      "payment",
-      "wechat",
-      "alipay",
-      "uniapp"
-    ],
+    "tags": ["lingsi", "payment", "wechat", "alipay", "uniapp"],
     "authors": []
   },
   "work/灵思/音果云音/APP/登录": {
     "title": "登录页",
     "description": "讲解音果云音项目登录页的实现，包括手机号登录、验证码、微信授权登录等。",
-    "tags": [
-      "lingsi",
-      "login",
-      "uniapp",
-      "wechat",
-      "auth"
-    ],
+    "tags": ["lingsi", "login", "uniapp", "wechat", "auth"],
     "authors": []
   },
   "work/灵思/音果云音/APP/详情": {
     "title": "详情",
     "description": "讲解音果云音项目详情页的实现，包括商品详情、音乐详情等页面功能。",
-    "tags": [
-      "lingsi",
-      "detail",
-      "uniapp",
-      "product"
-    ],
+    "tags": ["lingsi", "detail", "uniapp", "product"],
     "authors": []
   },
   "work/灵思/音果云音/APP/测试": {
     "title": "测试页",
     "description": "讲解音果云音项目测试页的实现，用于开发调试和功能验证。",
-    "tags": [
-      "lingsi",
-      "test",
-      "uniapp",
-      "debug"
-    ],
+    "tags": ["lingsi", "test", "uniapp", "debug"],
     "authors": []
   },
   "work/灵思/音果云音/APP/无感刷新": {
     "title": "无感刷新",
     "description": "讲解音果云音项目中 Token 无感刷新的实现方案。",
-    "tags": [
-      "lingsi",
-      "token",
-      "refresh",
-      "auth",
-      "uniapp"
-    ],
+    "tags": ["lingsi", "token", "refresh", "auth", "uniapp"],
     "authors": []
   },
   "work/灵思/音果云音/APP/更新": {
     "title": "更新",
     "description": "讲解音果云音项目应用更新的实现，包括版本检测和热更新机制。",
-    "tags": [
-      "lingsi",
-      "update",
-      "version",
-      "uniapp"
-    ],
+    "tags": ["lingsi", "update", "version", "uniapp"],
     "authors": []
   },
   "work/灵思/音果云音/APP/操作": {
     "title": "操作",
     "description": "讲解音果云音项目通用操作功能的实现，包括分享、收藏、下载等。",
-    "tags": [
-      "lingsi",
-      "operation",
-      "uniapp",
-      "share"
-    ],
+    "tags": ["lingsi", "operation", "uniapp", "share"],
     "authors": []
   },
   "work/灵思/音果云音/APP/分享": {
     "title": "分享",
     "description": "讲解音果云音项目分享功能的实现，包括微信分享、朋友圈分享等。",
-    "tags": [
-      "lingsi",
-      "share",
-      "wechat",
-      "uniapp"
-    ],
+    "tags": ["lingsi", "share", "wechat", "uniapp"],
     "authors": []
   },
   "work/灵思/音果云音/APP/分包": {
     "title": "分包",
     "description": "讲解音果云音项目分包策略的实现，优化小程序加载性能。",
-    "tags": [
-      "lingsi",
-      "subpackage",
-      "miniprogram",
-      "uniapp"
-    ],
+    "tags": ["lingsi", "subpackage", "miniprogram", "uniapp"],
     "authors": []
   },
   "work/灵思/音果云音/APP/商品": {
     "title": "sku 商品规格",
     "description": "讲解音果云音项目 SKU 商品规格选择的实现，包括多规格联动和价格计算。",
-    "tags": [
-      "lingsi",
-      "sku",
-      "product",
-      "uniapp",
-      "ecommerce"
-    ],
+    "tags": ["lingsi", "sku", "product", "uniapp", "ecommerce"],
     "authors": []
   },
   "work/灵思/音果云音/APP/Tabbar": {
     "title": "tabbar 页",
     "description": "讲解音果云音项目底部导航栏和 Tabbar 页面的实现。",
-    "tags": [
-      "lingsi",
-      "tabbar",
-      "uniapp",
-      "navigation"
-    ],
+    "tags": ["lingsi", "tabbar", "uniapp", "navigation"],
     "authors": []
   },
   "work/灵思/音果云音/APP/个人": {
     "title": "证件照裁剪",
     "description": "讲解音果云音项目个人中心证件照裁剪功能的实现。",
-    "tags": [
-      "lingsi",
-      "image",
-      "crop",
-      "uniapp",
-      "profile"
-    ],
+    "tags": ["lingsi", "image", "crop", "uniapp", "profile"],
     "authors": []
   },
   "work/灵思/音果云音/H5/海报页": {
     "title": "海报页",
     "description": "讲解音果云音项目 H5 海报页的实现，包括 Canvas 绘制和分享功能。",
-    "tags": [
-      "lingsi",
-      "poster",
-      "canvas",
-      "h5",
-      "share"
-    ],
+    "tags": ["lingsi", "poster", "canvas", "h5", "share"],
     "authors": []
   },
   "work/灵思/视频分销/视频轮播": {
     "title": "视频轮播",
     "description": "讲解视频分销项目视频轮播组件的实现。",
-    "tags": [
-      "lingsi",
-      "video",
-      "carousel",
-      "swiper"
-    ],
+    "tags": ["lingsi", "video", "carousel", "swiper"],
     "authors": []
   },
   "work/灵思/视频分销/请求封装": {
     "title": "请求封装",
     "description": "讲解视频分销项目请求封装的设计，包括拦截器、错误处理、Token 管理等。",
-    "tags": [
-      "lingsi",
-      "request",
-      "axios",
-      "interceptor",
-      "api"
-    ],
+    "tags": ["lingsi", "request", "axios", "interceptor", "api"],
     "authors": []
   },
   "work/灵思/视频分销/附件下载": {
     "title": "附件下载",
     "description": "讲解视频分销项目附件下载功能的实现，包括文件下载和进度管理。",
-    "tags": [
-      "lingsi",
-      "download",
-      "file",
-      "attachment"
-    ],
+    "tags": ["lingsi", "download", "file", "attachment"],
     "authors": []
   },
   "work/灵思/视频分销/图片上传组件封装": {
     "title": "图片上传组件封装",
     "description": "讲解视频分销项目图片上传组件的封装，包括多图上传、压缩、预览等功能。",
-    "tags": [
-      "lingsi",
-      "upload",
-      "image",
-      "component",
-      "compress"
-    ],
+    "tags": ["lingsi", "upload", "image", "component", "compress"],
     "authors": []
   },
   "work/灵思/视频分销/微信授权快捷登录": {
     "title": "微信快捷登录",
     "description": "讲解视频分销项目微信授权快捷登录的实现。",
-    "tags": [
-      "lingsi",
-      "wechat",
-      "login",
-      "auth",
-      "oauth"
-    ],
+    "tags": ["lingsi", "wechat", "login", "auth", "oauth"],
     "authors": []
   },
   "work/灵思/视频分销/关注公众号": {
     "title": "关注公众号",
     "description": "讲解视频分销项目引导用户关注公众号的实现。",
-    "tags": [
-      "lingsi",
-      "wechat",
-      "official-account",
-      "follow"
-    ],
+    "tags": ["lingsi", "wechat", "official-account", "follow"],
     "authors": []
   },
   "work/灵思/视频分销/分享": {
     "title": "分享",
     "description": "讲解视频分销项目分享功能的实现，包括微信分享和朋友圈分享。",
-    "tags": [
-      "lingsi",
-      "share",
-      "wechat",
-      "social"
-    ],
+    "tags": ["lingsi", "share", "wechat", "social"],
     "authors": []
   },
   "work/灵思/视频分销/商城": {
     "title": "商城",
     "description": "讲解视频分销项目商城模块的实现，包括商品列表、购物车、订单等功能。",
-    "tags": [
-      "lingsi",
-      "shop",
-      "ecommerce",
-      "cart",
-      "order"
-    ],
+    "tags": ["lingsi", "shop", "ecommerce", "cart", "order"],
     "authors": []
   },
   "work/灵思/视频分销/刷新token": {
     "title": "刷新 token",
     "description": "讲解视频分销项目 Token 刷新机制的实现方案。",
-    "tags": [
-      "lingsi",
-      "token",
-      "refresh",
-      "auth",
-      "security"
-    ],
+    "tags": ["lingsi", "token", "refresh", "auth", "security"],
     "authors": []
   },
   "work/灵思/职技网/下载附件": {
     "title": "下载附件",
     "description": "讲解职技网项目下载附件功能的实现。",
-    "tags": [
-      "lingsi",
-      "download",
-      "file",
-      "attachment"
-    ],
+    "tags": ["lingsi", "download", "file", "attachment"],
     "authors": []
   },
   "work/灵思/职技网/微信授权": {
     "title": "微信授权",
     "description": "讲解职技网项目微信授权登录的实现。",
-    "tags": [
-      "lingsi",
-      "wechat",
-      "auth",
-      "login",
-      "oauth"
-    ],
+    "tags": ["lingsi", "wechat", "auth", "login", "oauth"],
     "authors": []
   },
   "work/灵思/职技网/Vant组件二次封装": {
     "title": "vant 组件二次封装",
     "description": "讲解职技网项目中对 Vant 组件的二次封装实践。",
-    "tags": [
-      "lingsi",
-      "vant",
-      "component",
-      "encapsulation",
-      "vue"
-    ],
+    "tags": ["lingsi", "vant", "component", "encapsulation", "vue"],
     "authors": []
   },
   "work/灵思/华润水泥/图片对比可拖拽封装": {
     "title": "图片可拖拽对比轮子",
     "description": "讲解华润水泥项目中图片可拖拽对比组件的封装实现。",
-    "tags": [
-      "lingsi",
-      "image",
-      "compare",
-      "drag",
-      "component"
-    ],
+    "tags": ["lingsi", "image", "compare", "drag", "component"],
     "authors": []
   },
   "work/灵思/华润水泥/Vue-color的使用": {
     "title": "Vue-color 的使用",
     "description": "讲解华润水泥项目中 vue-color 颜色选择器的集成与使用。",
-    "tags": [
-      "lingsi",
-      "vue-color",
-      "color-picker",
-      "vue"
-    ],
+    "tags": ["lingsi", "vue-color", "color-picker", "vue"],
     "authors": []
   },
   "work/灵思/华润水泥/jeecg/表格行选中": {
     "title": "表格行选中",
     "description": "讲解华润水泥项目中 JEECG 表格行选中功能的实现。",
-    "tags": [
-      "lingsi",
-      "jeecg",
-      "table",
-      "selection",
-      "vue"
-    ],
+    "tags": ["lingsi", "jeecg", "table", "selection", "vue"],
     "authors": []
   },
   "work/灵思/华润水泥/jeecg/树组件默认展开": {
     "title": "树组件默认展开",
     "description": "讲解华润水泥项目中 JEECG 树组件默认展开节点的实现。",
-    "tags": [
-      "lingsi",
-      "jeecg",
-      "tree",
-      "expand",
-      "vue"
-    ],
+    "tags": ["lingsi", "jeecg", "tree", "expand", "vue"],
     "authors": []
   },
   "work/灵思/华润水泥/jeecg/vxe-table搭配其他组件": {
     "title": "j-vxe-table 搭配其他组件",
     "description": "讲解华润水泥项目中 vxe-table 与 JEECG 其他组件搭配使用的方案。",
-    "tags": [
-      "lingsi",
-      "jeecg",
-      "vxe-table",
-      "table",
-      "vue"
-    ],
+    "tags": ["lingsi", "jeecg", "vxe-table", "table", "vue"],
     "authors": []
   },
   "work/数说/需求洞察/代理配置": {
     "title": "代理配置指南",
     "description": "讲解数说需求洞察项目的代理配置，包括 Whistle 和 SwitchyOmega 的使用。",
-    "tags": [
-      "shushuo",
-      "proxy",
-      "whistle",
-      "debug",
-      "network"
-    ],
+    "tags": ["shushuo", "proxy", "whistle", "debug", "network"],
     "authors": []
   },
   "work/数说/nourseN次方/移动端/移动端跨域Iframe本地存储失效问题排查与解决": {
     "title": "移动端跨域 Iframe 本地存储失效问题排查与解决",
     "description": "排查移动端跨域 Iframe 导致 localStorage 无法获取的问题，分析根因并给出解决方案。",
-    "tags": [
-      "shushuo",
-      "iframe",
-      "localStorage",
-      "cross-origin",
-      "mobile"
-    ],
+    "tags": ["shushuo", "iframe", "localStorage", "cross-origin", "mobile"],
     "authors": []
   },
   "work/数说/nourseN次方/移动端/移动端空间切换导致Token丢失问题排查": {
     "title": "移动端空间切换导致 Token 丢失问题排查",
     "description": "排查移动端切换空间时 Token 丢失的问题，分析原因并给出解决方案。",
-    "tags": [
-      "shushuo",
-      "token",
-      "mobile",
-      "auth",
-      "debug"
-    ],
+    "tags": ["shushuo", "token", "mobile", "auth", "debug"],
     "authors": []
   },
   "work/数说/nourseN次方/移动端/Vant数字键盘组件在PC端与移动端的兼容性适配": {
     "title": "Vant 数字键盘组件在 PC 端与移动端的兼容性适配",
     "description": "讲解 Vant 数字键盘组件在 PC 端和移动端的兼容性适配方案。",
-    "tags": [
-      "shushuo",
-      "vant",
-      "keyboard",
-      "compatibility",
-      "mobile"
-    ],
+    "tags": ["shushuo", "vant", "keyboard", "compatibility", "mobile"],
     "authors": []
   },
   "work/数说/nourseN次方/移动端/移动端集成小红书JSSDK实现笔记分享": {
     "title": "移动端集成小红书 JS SDK 实现笔记分享",
     "description": "讲解移动端集成小红书 JS SDK 实现笔记分享功能的方法。",
-    "tags": [
-      "shushuo",
-      "xiaohongshu",
-      "sdk",
-      "share",
-      "mobile"
-    ],
+    "tags": ["shushuo", "xiaohongshu", "sdk", "share", "mobile"],
     "authors": []
   },
   "work/数说/nourseN次方/web端/基于iframe与postMessage的H5实时预览方案": {
     "title": "基于 iframe 与 postMessage 的 H5 实时预览方案",
     "description": "讲解利用 iframe 和 postMessage 实现 H5 页面实时预览的方案。",
-    "tags": [
-      "shushuo",
-      "iframe",
-      "postMessage",
-      "h5",
-      "preview"
-    ],
+    "tags": ["shushuo", "iframe", "postMessage", "h5", "preview"],
     "authors": []
   },
   "work/数说/nourseN次方/web端/基于FullCalendar的日程表组件封装与实践": {
     "title": "基于 FullCalendar 的日程表组件封装与实践",
     "description": "讲解基于 FullCalendar 封装的日程表组件，包括数据驱动、参数配置、跨组件联动等。",
-    "tags": [
-      "shushuo",
-      "FullCalendar",
-      "calendar",
-      "component",
-      "schedule"
-    ],
+    "tags": ["shushuo", "FullCalendar", "calendar", "component", "schedule"],
     "authors": []
   },
   "work/数说/nourseN次方/web端/GitSubmodule子模块管理指南": {
     "title": "Git Submodule 子模块管理指南",
     "description": "讲解 Git Submodule 子模块的管理方法，包括添加、更新、删除等操作。",
-    "tags": [
-      "shushuo",
-      "git",
-      "submodule",
-      "version-control"
-    ],
+    "tags": ["shushuo", "git", "submodule", "version-control"],
     "authors": []
   },
   "work/数说/AI报告/AI问答模块流式交互与富文本复制方案": {
     "title": "AI 问答模块流式交互与富文本复制方案",
     "description": "讲解 AI 报告项目中 AI 问答模块的流式交互实现和富文本复制方案。",
-    "tags": [
-      "shushuo",
-      "ai",
-      "stream",
-      "richtext",
-      "clipboard"
-    ],
+    "tags": ["shushuo", "ai", "stream", "richtext", "clipboard"],
     "authors": []
   },
   "work/数说/AI报告/CXO畅写编辑器集成方案": {
     "title": "CXO 畅写编辑器集成方案",
     "description": "讲解 AI 报告项目中集成 CXO 畅写编辑器的方案。",
-    "tags": [
-      "shushuo",
-      "cxo",
-      "editor",
-      "richtext",
-      "integration"
-    ],
+    "tags": ["shushuo", "cxo", "editor", "richtext", "integration"],
     "authors": []
   },
   "work/数说/AI报告/自动化路由配置指南": {
     "title": "自动化路由配置指南",
     "description": "讲解 AI 报告项目中自动化路由配置的实现方案。",
-    "tags": [
-      "shushuo",
-      "router",
-      "automation",
-      "vue",
-      "config"
-    ],
+    "tags": ["shushuo", "router", "automation", "vue", "config"],
     "authors": []
   },
   "work/南网/无人机/基于WebRTC的无人机实时直播流接入实践": {
     "title": "基于 WebRTC 的无人机实时直播流接入实践",
     "description": "讲解基于 WebRTC 和 ZLMediaKit 实现无人机实时视频流接入的完整方案，包括信令交互、SDP 交换等。",
-    "tags": [
-      "nangwang",
-      "webRTC",
-      "ZLMediaKit",
-      "drone",
-      "video"
-    ],
+    "tags": ["nangwang", "webRTC", "ZLMediaKit", "drone", "video"],
     "authors": []
   },
   "work/南网/无人机/公共表格组件的封装与拓展": {
     "title": "Vue3 + Element Plus 企业级动态表格组件 (DynamicTable) 设计与实践",
     "description": "讲解基于 Vue3 和 Element Plus 封装的企业级动态表格组件，支持动态列、搜索、分页等功能。",
-    "tags": [
-      "nangwang",
-      "vue3",
-      "element-plus",
-      "table",
-      "component"
-    ],
+    "tags": ["nangwang", "vue3", "element-plus", "table", "component"],
     "authors": []
   },
   "work/南网/无人机/公共表单组件的封装与拓展": {
     "title": "Vue3 + Element Plus 通用搜索表单组件 (SearchForm) 设计与实践",
     "description": "讲解基于 Vue3 和 Element Plus 封装的通用搜索表单组件，支持动态表单配置。",
-    "tags": [
-      "nangwang",
-      "vue3",
-      "element-plus",
-      "form",
-      "component"
-    ],
+    "tags": ["nangwang", "vue3", "element-plus", "form", "component"],
     "authors": []
   },
   "work/南网/无人机/Leaflet地图封装与使用": {
     "title": "Leaflet 地图的深度封装与室内外一体化实践",
     "description": "讲解南网无人机项目中 Leaflet 地图的封装与使用，包括地图初始化、图层管理、标注等。",
-    "tags": [
-      "nangwang",
-      "leaflet",
-      "map",
-      "drone",
-      "gis"
-    ],
+    "tags": ["nangwang", "leaflet", "map", "drone", "gis"],
     "authors": []
   },
   "vitepress/index": {
     "title": "关于此模块",
     "description": "VitePress 博客搭建系列引言，介绍刀刀博客从搭建到部署的整体历程与经验总结。",
-    "tags": [
-      "vitepress",
-      "blog",
-      "guide"
-    ],
+    "tags": ["vitepress", "blog", "guide"],
     "authors": []
   },
   "vitepress/know": {
     "title": "拓展学习",
     "description": "VitePress 拓展学习模块，收集路由重写、组件使用等知识点与功能使用技巧。",
-    "tags": [
-      "vitepress",
-      "knowledge",
-      "rewrite"
-    ],
+    "tags": ["vitepress", "knowledge", "rewrite"],
     "authors": []
   },
   "vitepress/algolia": {
     "title": "搜索",
     "description": "讲解 VitePress 博客中集成 Algolia 搜索与本地搜索的方案，包括申请流程、爬虫配置与 UI 定制。",
-    "tags": [
-      "vitepress",
-      "algolia",
-      "search",
-      "crawler"
-    ],
+    "tags": ["vitepress", "algolia", "search", "crawler"],
     "authors": []
   },
   "vitepress/review": {
     "title": "评论功能添加",
     "description": "讲解 VitePress 博客中集成 Giscus 评论系统的完整步骤，包括 GitHub 仓库配置与主题集成。",
-    "tags": [
-      "vitepress",
-      "giscus",
-      "comment"
-    ],
+    "tags": ["vitepress", "giscus", "comment"],
     "authors": []
   },
   "vitepress/build": {
     "title": "打包",
     "description": "讲解 VitePress 项目的打包配置，包括 base 路径设置、打包命令与常见问题处理。",
-    "tags": [
-      "vitepress",
-      "build",
-      "deploy"
-    ],
+    "tags": ["vitepress", "build", "deploy"],
     "authors": []
   },
   "vitepress/deploy": {
     "title": "部署",
     "description": "讲解 VitePress 博客部署到 Gitee Pages 和 GitHub Pages 的完整流程与注意事项。",
-    "tags": [
-      "vitepress",
-      "deploy",
-      "gitee",
-      "github"
-    ],
+    "tags": ["vitepress", "deploy", "gitee", "github"],
     "authors": []
   },
   "vitepress/dev": {
     "title": "搭建",
     "description": "讲解 VitePress 项目的搭建步骤，包括依赖安装、配置初始化与项目结构介绍。",
-    "tags": [
-      "vitepress",
-      "setup",
-      "guide"
-    ],
+    "tags": ["vitepress", "setup", "guide"],
     "authors": []
   },
   "about/project": {
     "title": "关于项目",
     "description": "介绍刀刀博客项目内容，涵盖面试亮点、难点、经验总结、项目介绍和项目优化等方面。",
-    "tags": [
-      "about",
-      "project",
-      "interview"
-    ],
+    "tags": ["about", "project", "interview"],
     "authors": []
   },
   "about/furtrue": {
     "title": "关于技术提升",
     "description": "分享技术提升的方向与思路，包括前端技术广度、深度以及学习路径规划。",
-    "tags": [
-      "about",
-      "skill",
-      "growth"
-    ],
+    "tags": ["about", "skill", "growth"],
     "authors": []
   },
   "about/prev": {
     "title": "关于前司",
     "description": "介绍前司工作经历，包括 Vue2、UniApp、App、H5 等技术栈的项目经验总结。",
-    "tags": [
-      "about",
-      "experience",
-      "vue2",
-      "uniapp"
-    ],
+    "tags": ["about", "experience", "vue2", "uniapp"],
     "authors": []
   },
   "about/pr": {
     "title": "如何提交 PR",
     "description": "介绍在 GitHub 上提交 PR 的完整流程，涵盖 element-plus、ant-design-vue、vitest 等开源项目的 PR 提交经验。",
-    "tags": [
-      "about",
-      "pr",
-      "github",
-      "open-source"
-    ],
+    "tags": ["about", "pr", "github", "open-source"],
     "authors": []
   },
   "about/blog": {
     "title": "关于刀刀博客",
     "description": "介绍刀刀博客的搭建历程、技术选型与内容规划，涵盖 VitePress 博客搭建经验。",
-    "tags": [
-      "about",
-      "blog",
-      "vitepress"
-    ],
+    "tags": ["about", "blog", "vitepress"],
     "authors": []
   },
   "about/index": {
     "title": "关于我",
     "description": "个人介绍页面，包含技术栈、工作经历和博客导航等信息。",
-    "tags": [
-      "about",
-      "resume"
-    ],
+    "tags": ["about", "resume"],
     "authors": []
   },
   "concept/javascript/knowledge/模块化": {
     "title": "模块化",
     "description": "讲解 JavaScript 模块化的发展历程，包括 CommonJS、AMD、ES Module 等模块化方案的对比与实践。",
-    "tags": [
-      "javascript",
-      "module",
-      "commonjs",
-      "esmodule"
-    ],
+    "tags": ["javascript", "module", "commonjs", "esmodule"],
     "authors": []
   },
   "concept/javascript/knowledge/事件循环": {
     "title": "事件循环",
     "description": "深入讲解 JavaScript 事件循环机制，包括宏任务、微任务、任务队列和浏览器渲染时机的关系。",
-    "tags": [
-      "javascript",
-      "event-loop",
-      "async",
-      "microtask"
-    ],
+    "tags": ["javascript", "event-loop", "async", "microtask"],
     "authors": []
   },
   "concept/javascript/knowledge/对象": {
     "title": "对象",
     "description": "讲解 JavaScript 对象的基础概念与操作，包括对象创建、属性描述符、原型链和常用 API。",
-    "tags": [
-      "javascript",
-      "object",
-      "prototype",
-      "basics"
-    ],
+    "tags": ["javascript", "object", "prototype", "basics"],
     "authors": []
   },
   "concept/javascript/knowledge/函数": {
     "title": "函数",
     "description": "讲解 JavaScript 函数的核心概念，包括函数声明、作用域、闭包、this 指向和箭头函数等。",
-    "tags": [
-      "javascript",
-      "function",
-      "closure",
-      "scope"
-    ],
+    "tags": ["javascript", "function", "closure", "scope"],
     "authors": []
   },
   "concept/javascript/knowledge/Promise": {
     "title": "Promise",
     "description": "讲解 Promise 的核心概念与使用，包括链式调用、静态方法、错误处理和异步编程模式。",
-    "tags": [
-      "javascript",
-      "promise",
-      "async"
-    ],
+    "tags": ["javascript", "promise", "async"],
     "authors": []
   },
   "concept/javascript/webapi/取色器封装": {
     "title": "取色器封装",
     "description": "讲解基于 EyeDropper API 或 Canvas 实现取色器功能的封装方法，支持从页面任意位置提取颜色。",
-    "tags": [
-      "javascript",
-      "webapi",
-      "eyedropper",
-      "color"
-    ],
+    "tags": ["javascript", "webapi", "eyedropper", "color"],
     "authors": []
   },
   "concept/css/expand/空白节点": {
     "title": "空白节点",
     "description": "讲解 CSS 中空白节点的概念与处理方式，包括 whitespace 属性、inline-block 间隙等问题。",
-    "tags": [
-      "css",
-      "whitespace",
-      "inline-block"
-    ],
+    "tags": ["css", "whitespace", "inline-block"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/Vue.js 3 的设计思路": {
     "title": "Vue.js 3 的设计思路",
     "description": "从整体架构角度阐述 Vue.js 3 的设计思路，包括声明式渲染、虚拟 DOM、编译器与渲染器的协作机制。",
-    "tags": [
-      "vue3",
-      "design",
-      "architecture",
-      "virtual-dom"
-    ],
+    "tags": ["vue3", "design", "architecture", "virtual-dom"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/简单 Diff 算法": {
     "title": "简单 Diff 算法",
     "description": "讲解 Vue.js 中简单 Diff 算法的实现原理，通过遍历新旧子节点找出可复用 DOM 节点的核心逻辑。",
-    "tags": [
-      "vue",
-      "diff",
-      "algorithm",
-      "virtual-dom"
-    ],
+    "tags": ["vue", "diff", "algorithm", "virtual-dom"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/渲染器的设计": {
     "title": "渲染器的设计",
     "description": "讲解 Vue.js 渲染器的设计原理，包括渲染器与响应系统的关系、虚拟 DOM 到真实 DOM 的挂载流程。",
-    "tags": [
-      "vue",
-      "renderer",
-      "virtual-dom",
-      "mount"
-    ],
+    "tags": ["vue", "renderer", "virtual-dom", "mount"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/挂载与更新": {
     "title": "挂载与更新",
     "description": "讲解 Vue.js 中挂载与更新的核心流程，包括首次渲染、更新策略和 DOM 操作优化。",
-    "tags": [
-      "vue",
-      "mount",
-      "update",
-      "dom"
-    ],
+    "tags": ["vue", "mount", "update", "dom"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/非原始值的响应式方案": {
     "title": "非原始值的响应式方案",
     "description": "讲解 Vue.js 3 中非原始值（对象、数组）的响应式实现方案，基于 Proxy 的拦截与依赖收集机制。",
-    "tags": [
-      "vue3",
-      "reactivity",
-      "proxy",
-      "object"
-    ],
+    "tags": ["vue3", "reactivity", "proxy", "object"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/原始值的响应式方案": {
     "title": "原始值的响应式方案",
     "description": "讲解 Vue.js 3 中原始值（ref）的响应式实现方案，通过 getter/setter 和 Refimpl 对象实现响应式。",
-    "tags": [
-      "vue3",
-      "reactivity",
-      "ref",
-      "primitive"
-    ],
+    "tags": ["vue3", "reactivity", "ref", "primitive"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/编译优化": {
     "title": "编译优化",
     "description": "讲解 Vue.js 编译优化策略，包括静态提升、补丁标志、Block Tree 等编译时优化技术。",
-    "tags": [
-      "vue",
-      "compiler",
-      "optimization",
-      "static-hoisting"
-    ],
+    "tags": ["vue", "compiler", "optimization", "static-hoisting"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/同构渲染": {
     "title": "同构渲染",
     "description": "讲解 Vue.js 同构渲染的实现原理，包括服务端渲染（SSR）、客户端激活（hydration）及注意事项。",
-    "tags": [
-      "vue",
-      "ssr",
-      "hydration",
-      "isomorphic"
-    ],
+    "tags": ["vue", "ssr", "hydration", "isomorphic"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/解析器": {
     "title": "解析器",
     "description": "讲解 Vue.js 模板解析器的实现原理，包括词法分析、语法分析、AST 构建和指令解析。",
-    "tags": [
-      "vue",
-      "parser",
-      "ast",
-      "compiler"
-    ],
+    "tags": ["vue", "parser", "ast", "compiler"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/编译器核心技术概览": {
     "title": "编译器核心技术概览",
     "description": "全面讲解 Vue.js 编译器的核心技术，包括模板编译流程、AST 转换、代码生成和优化策略。",
-    "tags": [
-      "vue",
-      "compiler",
-      "ast",
-      "codegen"
-    ],
+    "tags": ["vue", "compiler", "ast", "codegen"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/组件的实现原理": {
     "title": "组件的实现原理",
     "description": "讲解 Vue.js 组件的实现原理，包括组件注册、渲染、生命周期、插槽和事件机制。",
-    "tags": [
-      "vue",
-      "component",
-      "lifecycle",
-      "slot"
-    ],
+    "tags": ["vue", "component", "lifecycle", "slot"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/异步组件与函数式组件": {
     "title": "异步组件与函数式组件",
     "description": "讲解 Vue.js 异步组件（defineAsyncComponent）与函数式组件的实现原理、加载策略和适用场景。",
-    "tags": [
-      "vue",
-      "async",
-      "functional",
-      "component"
-    ],
+    "tags": ["vue", "async", "functional", "component"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/内建组件和模块": {
     "title": "内建组件和模块",
     "description": "讲解 Vue.js 内建组件（KeepAlive、Teleport、Transition）和模块的实现原理与使用方式。",
-    "tags": [
-      "vue",
-      "builtin",
-      "keepalive",
-      "teleport",
-      "transition"
-    ],
+    "tags": ["vue", "builtin", "keepalive", "teleport", "transition"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/快速 Diff 算法": {
     "title": "快速 Diff 算法",
     "description": "讲解 Vue.js 3 中快速 Diff 算法的实现原理，通过预处理和最长递增子序列优化虚拟 DOM 对比性能。",
-    "tags": [
-      "vue3",
-      "diff",
-      "algorithm",
-      "lis"
-    ],
+    "tags": ["vue3", "diff", "algorithm", "lis"],
     "authors": []
   },
   "read/vue/Vue.js设计与实现/双端 Diff 算法": {
     "title": "双端 Diff 算法",
     "description": "讲解 Vue.js 2 中双端 Diff 算法的实现原理，通过新旧首尾指针双向比较优化虚拟 DOM 对比。",
-    "tags": [
-      "vue2",
-      "diff",
-      "algorithm",
-      "virtual-dom"
-    ],
+    "tags": ["vue2", "diff", "algorithm", "virtual-dom"],
     "authors": []
   },
   "vitepress/css": {
     "title": "样式美化",
     "description": "VitePress 博客样式美化指南，包括自定义主题、CSS 变量覆盖和响应式布局调整。",
-    "tags": [
-      "vitepress",
-      "css",
-      "theme",
-      "style"
-    ],
+    "tags": ["vitepress", "css", "theme", "style"],
     "authors": []
   },
   "read/vite/深入浅出Vite/代码规范：如何利用 Lint 工具链来保证代码风格和质量？": {
     "title": "前端代码规范工具链",
     "description": "系统介绍前端代码规范工具链：ESLint 配置与原理、Prettier 格式化、Stylelint 样式检查、Husky+lint-staged Git 提交工作流及 Commitlint 提交信息规范。",
-    "tags": [
-      "vite",
-      "eslint",
-      "prettier",
-      "stylelint",
-      "husky",
-      "lint-staged"
-    ],
+    "tags": ["vite", "eslint", "prettier", "stylelint", "husky", "lint-staged"],
     "authors": [
       {
         "author": "神三元",
@@ -4940,131 +3182,79 @@
   "read/vite/深入浅出Vite/开篇：让 Vite 助力你的前端工程化之路": {
     "title": "开篇 ：让 Vite 助力你的前端工程化之路",
     "description": "深入浅出 Vite 系列开篇，介绍 Vite 的诞生背景、核心优势以及前端工程化的发展历程。",
-    "tags": [
-      "vite",
-      "engineering",
-      "intro",
-      "build"
-    ],
+    "tags": ["vite", "engineering", "intro", "build"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/LangChain框架": {
     "title": "LangChain框架",
     "description": "介绍 LangChain 作为大模型应用开发框架的定位与组成，说明如何用链式调用把模型、提示词与工具组装成可执行流程。",
-    "tags": [
-      "ai",
-      "langchain",
-      "llm",
-      "agent"
-    ],
+    "tags": ["ai", "langchain", "llm", "agent"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/LLM是什么": {
     "title": "什么是 LLM",
     "description": "说明大语言模型的训练数据基础、上下文理解方式，以及通过预测下一个 Token 生成自然语言的原理。",
-    "tags": [
-      "ai",
-      "llm",
-      "token",
-      "nlp"
-    ],
+    "tags": ["ai", "llm", "token", "nlp"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/前言": {
     "title": "从问答到 Agent 执行",
     "description": "交代 AI 从问答到执行任务的转变，以及本系列从工程基础到 Agent 落地的学习安排。",
-    "tags": [
-      "ai",
-      "agent",
-      "intro"
-    ],
+    "tags": ["ai", "agent", "intro"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/提示词工程": {
     "title": "提示词工程",
     "description": "讲解面向大模型的提示词设计方法，包括角色、约束与结构化输出等工程化写法。",
-    "tags": [
-      "ai",
-      "prompt",
-      "llm"
-    ],
+    "tags": ["ai", "prompt", "llm"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/调试大模型 API": {
     "title": "购买调试大模型 API",
     "description": "以阿里百炼为例说明大模型 API 的开通、鉴权与调试流程，便于后续课程直接调用。",
-    "tags": [
-      "ai",
-      "api",
-      "bailian",
-      "llm"
-    ],
+    "tags": ["ai", "api", "bailian", "llm"],
     "authors": []
   },
   "practice/ai/AI Agent+智能大屏设计器/第二章 AI Agent 工程基础/项目搭建": {
     "title": "项目搭建",
     "description": "给出 Node.js 与 pnpm 版本要求及项目初始化步骤，作为后续 Agent 实验的工程起点。",
-    "tags": [
-      "ai",
-      "nodejs",
-      "pnpm",
-      "setup"
-    ],
+    "tags": ["ai", "nodejs", "pnpm", "setup"],
     "authors": []
   },
   "read/vite/深入浅出Vite/双引擎架构：Vite 是如何站在巨人的肩膀上实现的？": {
     "title": "双引擎架构：Vite 是如何站在巨人的肩膀上实现的？",
     "description": "拆解 Vite 对 Esbuild 与 Rollup 的分工，说明预构建、转译、压缩与生产打包如何组成双引擎架构。",
-    "tags": [
-      "vite",
-      "esbuild",
-      "rollup",
-      "architecture"
-    ],
+    "tags": ["vite", "esbuild", "rollup", "architecture"],
     "authors": []
   },
   "work/南网/无人机/Cesium室外实景模型渲染设计与实践": {
     "title": "Cesium 3D Tiles（b3dm）室外实景模型渲染设计与实践",
     "description": "介绍倾斜摄影 3D Tiles 成果在 Cesium 中的加载、瓦片判定与室外实景渲染实践。",
-    "tags": [
-      "cesium",
-      "3d-tiles",
-      "b3dm",
-      "gis"
-    ],
+    "tags": ["cesium", "3d-tiles", "b3dm", "gis"],
     "authors": []
   },
   "work/南网/无人机/企业级定时任务Cron表达式的前端优雅封装与实战": {
     "title": "企业级定时任务 Cron 表达式的前端优雅封装与实战",
     "description": "讲解巡检定时任务配置界面如何将用户选择转换为 Quartz Cron 表达式，以及工具模块的封装方式。",
-    "tags": [
-      "cron",
-      "quartz",
-      "vue",
-      "utils"
-    ],
+    "tags": ["cron", "quartz", "vue", "utils"],
     "authors": []
   },
   "work/南网/无人机/点云2D地图模块设计与实践": {
     "title": "点云 2D 地图（PNG + 元数据）模块设计与实践",
     "description": "说明室内点云由 3D 改为高度切片 2D 俯视图的原因，以及 PNG 与元数据在 Leaflet 上的叠加与交互。",
-    "tags": [
-      "point-cloud",
-      "leaflet",
-      "map",
-      "png"
-    ],
+    "tags": ["point-cloud", "leaflet", "map", "png"],
     "authors": []
   },
   "work/南网/无人机/点云3D可视化与标注模块": {
     "title": "点云3D可视化与标注模块",
     "description": "介绍浏览器端 PCD 点云展示、模型资产管理与空间标注的实现路径。",
-    "tags": [
-      "point-cloud",
-      "threejs",
-      "pcd",
-      "annotation"
-    ],
+    "tags": ["point-cloud", "threejs", "pcd", "annotation"],
+    "authors": []
+  },
+  "work/南网/无人机/沙箱地图样式隔离与单例多消费者架构实践": {
+    "title": "沙箱地图的样式隔离与单例多消费者架构实践",
+    "description": "讲解第三方地图 SDK 的 CSS 防火墙与同源 iframe 沙箱、单例宿主加 Teleport 占位器、多消费者激活仲裁与钻取状态机。",
+    "tags": ["nangwang", "gis", "sandbox", "vue3", "iframe"],
     "authors": []
   }
 }

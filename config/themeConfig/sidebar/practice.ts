@@ -265,7 +265,7 @@ const handle = [
 
 const ai = [
   {
-    text: '企业级AI应用开发实战(js版)',
+    text: '企业级AI应用开发实战',
     collapsed: true,
     items: [
       {
@@ -274,29 +274,29 @@ const ai = [
         items: [
           {
             text: '大模型接口',
-            link: '/ai/企业级AI应用开发实战(js版)/大模型接口',
+            link: '/ai/企业级AI应用开发实战/大模型接口',
           },
           {
             text: '搭建服务器',
-            link: '/ai/企业级AI应用开发实战(js版)/搭建服务器',
+            link: '/ai/企业级AI应用开发实战/搭建服务器',
           },
           {
             text: '提示词工程',
-            link: '/ai/企业级AI应用开发实战(js版)/提示词工程',
+            link: '/ai/企业级AI应用开发实战/提示词工程',
           },
           {
             text: '上下文的威力',
-            link: '/ai/企业级AI应用开发实战(js版)/上下文的威力',
+            link: '/ai/企业级AI应用开发实战/上下文的威力',
           },
           {
             text: 'Token 消耗优化',
-            link: '/ai/企业级AI应用开发实战(js版)/Token%20消耗优化',
+            link: '/ai/企业级AI应用开发实战/Token%20消耗优化',
           },
-          { text: '前端界面', link: '/ai/企业级AI应用开发实战(js版)/前端界面' },
-          { text: '流式传输', link: '/ai/企业级AI应用开发实战(js版)/流式传输' },
+          { text: '前端界面', link: '/ai/企业级AI应用开发实战/前端界面' },
+          { text: '流式传输', link: '/ai/企业级AI应用开发实战/流式传输' },
           {
             text: 'Function Tool',
-            link: '/ai/企业级AI应用开发实战(js版)/Function%20Tool',
+            link: '/ai/企业级AI应用开发实战/Function%20Tool',
           },
         ],
       },
@@ -304,13 +304,31 @@ const ai = [
         text: '进阶开发技巧',
         collapsed: true,
         items: [
-          // {
-          //   text: 'Function tool',
-          //   link: '/ai/企业级AI应用开发实战(js版)/tool',
-          // },
           {
             text: '前端工具卡片',
-            link: '/ai/企业级AI应用开发实战(js版)/前端工具卡片',
+            link: '/ai/企业级AI应用开发实战/前端工具卡片',
+          },
+          {
+            text: '向量化与检索',
+            link: '/ai/企业级AI应用开发实战/向量化与检索',
+          },
+          {
+            text: 'RAG本地知识库',
+            link: '/ai/企业级AI应用开发实战/RAG本地知识库',
+          },
+          {
+            text: 'Agent长期记忆',
+            link: '/ai/企业级AI应用开发实战/Agent长期记忆',
+          },
+          {
+            text: 'MCP',
+            collapsed: true,
+            items: [
+              {
+                text: 'MCP 协议',
+                link: '/ai/mcp/MCP协议',
+              },
+            ],
           },
         ],
       },

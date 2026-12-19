@@ -36,7 +36,7 @@ export default [
           },
           {
             text: 'AI学习',
-            link: '/ai/企业级AI应用开发实战(js版)/大模型接口',
+            link: '/ai/企业级AI应用开发实战/大模型接口',
           },
         ],
       },
