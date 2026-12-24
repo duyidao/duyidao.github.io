@@ -187,3 +187,5 @@ await client.connect(transport) // 连上transport的client对象
         style Left fill:#5B9BD5,color:#fff,stroke:#fff
         style Right fill:#5B9BD5,color:#fff,stroke:#fff
     ```
+
+    > sse方案虽然是老方案，但是很多存量市场还是这个方案，比如阿里云的mcp市场都是sse，还是得知道这类mcp是怎么工作的。

@@ -328,6 +328,14 @@ const ai = [
                 text: 'MCP 协议',
                 link: '/ai/mcp/MCP协议',
               },
+              {
+                text: 'MCP提供Function tools',
+                link: '/ai/mcp/MCP提供Function tools',
+              },
+              {
+                text: 'MCP 提供资源和模版',
+                link: '/ai/mcp/MCP提供资源和模版',
+              },
             ],
           },
         ],
