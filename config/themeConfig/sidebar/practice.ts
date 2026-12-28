@@ -336,6 +336,14 @@ const ai = [
                 text: 'MCP 提供资源和模版',
                 link: '/ai/mcp/MCP提供资源和模版',
               },
+              {
+                text: '本地 MCP',
+                link: '/ai/mcp/本地MCP',
+              },
+              {
+                text: '调用第三方 MCP',
+                link: '/ai/mcp/调用第三方MCP',
+              },
             ],
           },
         ],

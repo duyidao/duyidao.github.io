@@ -1,6 +1,6 @@
 # MCP 提供资源和模版
 
-# 回顾
+## 回顾
 
 之前用mcp做了function tool，这是mcp最常见的用法。但是既然mcp叫模型上下文协议，必然不只是提供个function tool这么简单。
 
@@ -142,7 +142,7 @@ async (arg) => {
    return {
      messages: [
        {
-         role: "system",
+         role: "user",
          content: {
            type: "text",
            text: `我叫${name}，今年${number}岁`
@@ -167,4 +167,67 @@ const e = await client.getPrompt({
     number: 26
   }
 })
+```
+
+## 作用
+
+### 提供统一的上下文
+
+之前说过每个AI Agent，需要针对性的给一个上下文，这个上下文有一个基本模版，比如说角色、输入要求、输出要求这些。
+
+为了避免有些团队水平不行，写不出好的上下文，可以考虑在MCP里提供模版。
+
+::: code-group
+```md
+# 角色
+你是一个${role}
+# 输入要求
+对提问者的输出有如下要求：${input}
+# 输出要求
+对你的输出有如下要求：${output}
+# 禁止回答
+黄赌毒
+```
+```js [mcpServer.js]
+server.registerPrompt("通用上下文",{
+  title: "a",
+  description: "b",
+  argsSchema: {
+    role: z.string(),
+    input: z.string(),
+    output: z.string()
+  }
+},
+async (arg) => {
+  const { role, input, output } = arg
+  const buf = fs.readFileSync('./demo.md')
+  const bufString = buf.toString()
+  const _bufString = bufString.replace('${role}', role).replace('${input}', input).replace('${output}', output)
+   return {
+     messages: [
+       {
+         role: "user",
+         content: {
+           type: "text",
+           text: `我叫${name}，今年${number}岁`
+         }
+       }
+     ],
+   };
+  }
+);
+```
+:::
+
+### 提供RAG
+
+之前做了RAG本地知识库，其实很多时候本地知识库是从公司的公共文档里提取出相关内容。
+
+那现在公共文档都统一放到MCP上维护了，是不是RAG也可以呢？到时候客户端就不用自己做RAG操作了，统一在MCP服务做，MCP服务直接返回对应的对话不就好了？
+
+思路如下：
+
+```mermaid
+flowchart TB
+    A["本地文档的读取，切片，<br>向量化，向量储存检索都<br>移动到MCP服务器"] --> B["某个应用收到用户提问"] --> C["调用mcp服务提供的rag<br>对话模板，并携带用户的<br>提问给到mcp服务"] --> D["在mcp服务上用用户的<br>提问检索出相关内容"] --> E["相关内容组成一个消息<br>返回给客户端"] --> F["某个应用拿到返回作为<br>上下文请求到大模型"]
 ```

@@ -1,0 +1,6 @@
+# Commit Message Rules
+
+All generated commit messages must be written in Simplified Chinese (简体中文).
+
+- Use a conventional type prefix when helpful (`feat`, `fix`, `docs`, `chore`), then a Chinese summary.
+- Do not generate English commit messages by default.
